@@ -64,6 +64,7 @@ h2 { margin: 0; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.05; letter-s
 .entry.mini .facts li { padding: 8px 0; font-size: 14px; }
 .stills span { display: block; margin-top: 8px; font-size: 13px; color: var(--faint); }
 .stills { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 12px; margin: 8px 0 0; padding: 0; list-style: none; }
+.stills.print img { aspect-ratio: 210 / 297; }
 .stills img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: var(--raise); transition: transform .25s cubic-bezier(.2,.8,.2,1); }
 
 /* Services */
@@ -220,6 +221,26 @@ footer small { color: var(--faint); font-size: 14px; }
       </ul>
     </article>
 
+    <article class="entry">
+      <div>
+        <h3><span class="nm">Capstone Bee</span><span class="ds">: a wine and spirits catalogue for print</span></h3>
+        <p>A 16-page A4 product portfolio for a Lagos importer of Italian wines, bitters, tequila and olive oil. I pulled the bottles, vineyard details and tasting notes out of the producers' own brochures, found clean product photos on their websites, cut every bottle out, and laid out the catalogue page by page, ready for the printer.</p>
+        <p class="stack-line">Print layout · image cut-outs · product copy · HTML and CSS to PDF (WeasyPrint) · Python</p>
+      </div>
+      <ul class="facts">
+        <li>11 product ranges, each with grapes, vineyard, ageing and food pairing</li>
+        <li>Bottles cut out and set on one consistent cream page</li>
+        <li>Cover, a letter from the CEO and a trade enquiries page</li>
+        <li>Layout built in code, so a new product or price list is a quick update</li>
+      </ul>
+      <ul class="stills print" aria-label="Catalogue pages">
+        <li><img src="img/wine-cover.webp" width="480" height="680" decoding="async" alt="Catalogue cover: Wine and Spirits Portfolio"><span>Cover</span></li>
+        <li><img src="img/wine-sparkling.webp" width="480" height="680" decoding="async" alt="Catalogue page: Sparkling and Prosecco"><span>Sparkling and Prosecco</span></li>
+        <li><img src="img/wine-dry-red.webp" width="480" height="680" decoding="async" alt="Catalogue page: Dry red wines"><span>Dry red</span></li>
+        <li><img src="img/wine-wooden-case.webp" width="480" height="680" decoding="async" alt="Catalogue page: Wooden case selection"><span>Wooden case selection</span></li>
+      </ul>
+    </article>
+
   </section>
 
   <section class="sec" id="more">
@@ -296,7 +317,7 @@ footer small { color: var(--faint); font-size: 14px; }
         <h3>SEO, outreach and analytics</h3>
         <p>Search work on the live site: Search Console reviews, page titles rewritten for what people actually search, a sitemap of every match page, and outreach emails to sports news sites asking to be listed.</p>
         <p class="proof"><b>4,036 pages indexed</b> by Google and <b>538 search clicks</b> in 28 days (Search Console, 11 Nov 2026).</p>
-        <p class="stack-line">SEO · Google Search Console · sitemaps · outreach · Google Search Console · Microsoft Clarity · competitor research</p>
+        <p class="stack-line">SEO · Google Search Console · sitemaps · outreach · Microsoft Clarity · competitor research</p>
       </div>
       <ul class="facts">
         <li>Title rewrites shipped and checked live on the site</li>
@@ -325,7 +346,7 @@ footer small { color: var(--faint); font-size: 14px; }
     <header><h2>What I can do for your brand</h2></header>
     <div class="offer">
       <div><h3>Build web apps and games</h3><p>Web apps, installable phone apps, dashboards and browser games in React, TypeScript, Node and Postgres. Tested, and cheap to run.</p></div>
-      <div><h3>Launch it on film</h3><p>Launch films, explainers, voiceovers and social cuts from your real product, with a brand character, AI visuals, sound design and graphics.</p></div>
+      <div><h3>Launch it on film and in print</h3><p>Launch films, explainers, voiceovers and social cuts from your real product, plus brochures and catalogues ready for the printer.</p></div>
       <div><h3>Run your social media</h3><p>A content plan, daily posts, replies and reports across X, Instagram, TikTok, YouTube and Telegram.</p></div>
       <div><h3>Automate it with AI</h3><p>Agents and bots that post, reply and report on their own, with clear rules and human approval.</p></div>
       <div><h3>Train and check AI</h3><p>Write the instructions, examples and checks that teach AI your rules, then review what it produces.</p></div>
