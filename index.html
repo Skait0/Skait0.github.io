@@ -3,185 +3,290 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mayowa Owoeye · Product engineer</title>
-<meta name="description" content="Mayowa Oluwatobiloba Owoeye: product engineer for brands. React and TypeScript apps, launch films and motion design, and social automation. Built and runs Soccerwizard, a football data product with 1,169 users.">
+<title>Mayowa Owoeye · Product engineer for brands</title>
+<meta name="description" content="Mayowa Oluwatobiloba Owoeye builds products, launch films, social media, automation and AI agent workflows for brands. Built and runs Soccerwizard, a football data product with 1,169 users.">
+<meta name="theme-color" content="#0E0F0E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg: #0E0F0E; --panel: #161816; --line: #262926; --text: #EDEEE9; --soft: #A9ADA4; --faint: #7D8178;
-  --accent: #FF6B35; --mono: 'Geist Mono', ui-monospace, monospace;
-  color-scheme: dark;
+  --bg: #0E0F0E; --raise: #151715; --line: #272A27; --text: #EDEEE9; --soft: #AEB2A9; --faint: #8A8E85;
+  --accent: #FF6B35; --on-accent: #160A04; --mono: 'Geist Mono', ui-monospace, monospace;
+  color-scheme: dark; accent-color: var(--accent);
 }
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 400 16px/1.6 'Geist', system-ui, sans-serif; }
-a { color: inherit; }
-.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+html { -webkit-text-size-adjust: 100%; scrollbar-color: var(--line) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 16px/1.6 'Geist', system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+::selection { background: var(--accent); color: var(--on-accent); }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+img { display: block; max-width: 100%; height: auto; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
 
-header.top { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 48px; padding: 88px 0 64px; align-items: end; }
-.kicker { font: 500 13px/1 var(--mono); letter-spacing: .04em; color: var(--faint); margin: 0 0 22px; }
-.kicker b { color: var(--accent); font-weight: 500; }
-h1 { margin: 0; font-size: clamp(40px, 6.4vw, 76px); line-height: 1; letter-spacing: -.035em; font-weight: 700; }
-h1 span { color: var(--soft); font-weight: 500; }
-.intro { margin: 0; color: var(--soft); font-size: 17px; max-width: 42ch; }
+/* Hero */
+.hero { padding: 96px 0 80px; border-bottom: 1px solid var(--line); }
+h1 { margin: 0; font-size: clamp(44px, 7.2vw, 92px); line-height: .98; letter-spacing: -.04em; font-weight: 700; text-wrap: balance; max-width: 13ch; }
+.role { margin: 18px 0 0; font-size: clamp(22px, 2.8vw, 34px); line-height: 1.25; letter-spacing: -.025em; font-weight: 500; color: var(--soft); }
+.role em { font-style: normal; color: var(--accent); }
+.hero-foot { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 48px; margin-top: 56px; align-items: end; }
+.intro { margin: 0; color: var(--soft); font-size: 18px; max-width: 52ch; }
 .intro strong { color: var(--text); font-weight: 600; }
-.cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
-.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 8px; border: 1px solid var(--line); text-decoration: none; font-weight: 600; font-size: 15px; white-space: nowrap; }
-.btn.main { background: var(--accent); border-color: var(--accent); color: #140A05; }
-@media (hover: hover) { .btn:hover { border-color: var(--soft); } .btn.main:hover { filter: brightness(1.08); } .work a.more:hover { color: var(--accent); } }
+.cta { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 8px; border: 1px solid var(--line); text-decoration: none; font-weight: 600; font-size: 15px; white-space: nowrap; transition: border-color .15s, filter .15s; }
+.btn.main { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .btn:active { transform: translateY(1px); }
-.btn:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.avail { grid-column: 1 / -1; margin: 0; font-size: 14px; color: var(--faint); }
+.avail b { color: var(--text); font-weight: 500; }
 
-.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.stats div { padding: 22px 0; }
-.stats div + div { padding-left: 24px; border-left: 1px solid var(--line); }
-.stats b { display: block; font-size: clamp(26px, 3.4vw, 38px); font-weight: 700; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
-.stats span { color: var(--faint); font-size: 14px; }
+/* Sections */
+h2 { margin: 0; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.05; letter-spacing: -.03em; font-weight: 600; }
+.sec { padding: 96px 0 0; }
+.sec > header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px 32px; margin-bottom: 16px; }
+.sec > header p { margin: 0; color: var(--faint); max-width: 44ch; }
 
-h2 { font: 500 13px/1 var(--mono); letter-spacing: .04em; color: var(--faint); margin: 88px 0 8px; text-transform: uppercase; }
-.work { list-style: none; margin: 0; padding: 0; }
-.work li { display: grid; grid-template-columns: 56px minmax(0, 1.1fr) minmax(0, 1fr); gap: 24px; padding: 36px 0; border-bottom: 1px solid var(--line); }
-.work .n { font: 500 14px/1.9 var(--mono); color: var(--accent); }
-.work h3 { margin: 0 0 10px; font-size: 26px; line-height: 1.15; letter-spacing: -.02em; font-weight: 600; }
-.work p { margin: 0; color: var(--soft); }
-.work .facts { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; align-content: start; font-size: 15px; }
-.work .facts li { display: block; padding: 0 0 0 14px; border: 0; position: relative; color: var(--text); }
-.work .facts li::before { content: ""; position: absolute; left: 0; top: .72em; width: 5px; height: 5px; background: var(--faint); }
-.tags { margin-top: 14px; font: 400 13px/1.7 var(--mono); color: var(--faint); }
-.links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 16px; }
-.work a.more { font-weight: 600; font-size: 15px; text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+/* Work entries */
+.entry { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 48px; padding: 44px 0; border-top: 1px solid var(--line); }
+.entry h3 { margin: 0 0 12px; font-size: clamp(22px, 2.3vw, 28px); line-height: 1.15; letter-spacing: -.02em; font-weight: 600; text-wrap: balance; }
+.entry p { margin: 0; color: var(--soft); max-width: 60ch; }
+.proof { margin-top: 18px !important; color: var(--text) !important; font-size: 17px; }
+.proof b { font-weight: 600; color: var(--accent); }
+.stack-line { margin-top: 16px; font-size: 14px; color: var(--faint); }
+.links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 18px; }
+.links a { font-weight: 600; font-size: 15px; text-decoration: underline; text-decoration-color: var(--line); }
+.facts { margin: 0; padding: 0; list-style: none; align-self: start; }
+.facts li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 15px; }
+.facts li:first-child { border-top: 0; padding-top: 0; }
+.stills span { display: block; margin-top: 8px; font-size: 13px; color: var(--faint); }
+.stills { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 12px; margin: 8px 0 0; padding: 0; list-style: none; }
+.stills img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: var(--raise); transition: transform .25s cubic-bezier(.2,.8,.2,1); }
 
-.skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); }
-.skills div { padding: 24px 24px 24px 0; }
-.skills div + div { padding-left: 24px; border-left: 1px solid var(--line); }
-.skills h3 { margin: 0 0 8px; font-size: 17px; font-weight: 600; }
-.skills p { margin: 0; color: var(--soft); font-size: 15px; }
-.stack { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 16px; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 15px; }
-.stack b { font-weight: 600; } .stack span { color: var(--soft); font-family: var(--mono); font-size: 14px; line-height: 1.8; }
-@media (max-width: 760px) { .stack { grid-template-columns: 1fr; gap: 6px; } }
-.one { margin: 28px 0 0; font-size: clamp(19px, 2.4vw, 24px); line-height: 1.35; letter-spacing: -.015em; font-weight: 500; max-width: 34ch; }
+/* Services */
+.offer { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+.offer div { padding: 28px 24px 28px 0; }
+.offer div:not(:nth-child(3n+1)) { padding-left: 24px; border-left: 1px solid var(--line); }
+.offer div:nth-child(n+4) { border-top: 1px solid var(--line); }
+.offer h3 { margin: 0 0 8px; font-size: 18px; font-weight: 600; letter-spacing: -.01em; }
+.offer p { margin: 0; color: var(--soft); font-size: 15px; }
+.tools { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 16px; margin-top: 48px; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 15px; }
+.tools b { font-weight: 600; }
+.tools span { color: var(--soft); font-family: var(--mono); font-size: 14px; line-height: 1.8; }
+.pitch { margin: 64px 0 0; font-size: clamp(24px, 3vw, 36px); line-height: 1.2; letter-spacing: -.025em; font-weight: 500; max-width: 26ch; text-wrap: balance; }
+.pitch span { color: var(--soft); }
 
-footer { margin-top: 96px; padding: 48px 0 64px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: end; }
-footer h2 { margin: 0 0 12px; }
-footer .big { font-size: clamp(22px, 3vw, 32px); font-weight: 600; letter-spacing: -.02em; text-decoration: none; overflow-wrap: anywhere; }
-footer small { color: var(--faint); font-size: 13px; }
+footer { margin-top: 112px; padding: 56px 0 72px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: end; }
+footer p { margin: 0 0 10px; color: var(--faint); font-size: 15px; }
+footer .mail { font-size: clamp(24px, 3.4vw, 40px); font-weight: 600; letter-spacing: -.025em; text-decoration: none; overflow-wrap: anywhere; }
+footer small { color: var(--faint); font-size: 14px; }
 
-@media (max-width: 760px) {
+@media (hover: hover) {
+  .btn:hover { border-color: var(--soft); }
+  .btn.main:hover { filter: brightness(1.08); }
+  .links a:hover, footer .mail:hover { color: var(--accent); }
+  .stills img:hover { transform: translateY(-4px); }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+@media (max-width: 860px) {
   .wrap { padding: 0 16px; }
-  header.top { grid-template-columns: 1fr; gap: 24px; padding: 56px 0 40px; }
-  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .stats div:nth-child(3) { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
-  .stats div:nth-child(4) { border-top: 1px solid var(--line); }
-  h2 { margin-top: 64px; }
-  .work li { grid-template-columns: 1fr; gap: 12px; padding: 28px 0; }
-  .work h3 { font-size: 22px; }
-  .skills { grid-template-columns: 1fr; }
-  .skills div, .skills div + div { padding: 20px 0; border-left: 0; }
-  .skills div + div { border-top: 1px solid var(--line); }
+  .hero { padding: 56px 0 48px; }
+  .hero-foot { grid-template-columns: 1fr; gap: 24px; margin-top: 32px; }
+  .cta { justify-content: flex-start; }
+  .intro { font-size: 17px; }
+  .sec { padding-top: 72px; }
+  .entry { grid-template-columns: 1fr; gap: 24px; padding: 32px 0; }
+  .stills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .offer { grid-template-columns: 1fr 1fr; }
+  .offer div, .offer div:not(:nth-child(3n+1)) { padding: 24px 16px 20px 0; border-left: 0; border-top: 0; }
+  .offer div:nth-child(even) { padding-left: 16px; border-left: 1px solid var(--line); }
+  .offer div:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .tools { grid-template-columns: 1fr; gap: 6px; }
+}
+@media (max-width: 480px) {
+  .offer { grid-template-columns: 1fr; }
+  .offer div:nth-child(even) { padding-left: 0; border-left: 0; }
+  .offer div + div { border-top: 1px solid var(--line); }
 }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
-    <div>
-      <p class="kicker"><b>●</b> Product engineer for brands · Nigeria · remote and freelance</p>
-      <h1>Mayowa Oluwatobiloba Owoeye<span>.</span></h1>
-    </div>
-    <div>
-      <p class="intro">I help brands build, launch and grow products. I write the <strong>React and TypeScript</strong> app, make the <strong>launch films</strong> and social content, and set up the <strong>automation</strong> that keeps it all posting and running every day.</p>
+<main class="wrap">
+  <section class="hero">
+    <h1>Mayowa Oluwatobiloba Owoeye</h1>
+    <p class="role">Product engineer for brands. Web, apps and games. I build it, <em>film it</em> and keep it running.</p>
+    <div class="hero-foot">
+      <p class="intro">I write the <strong>React and TypeScript</strong> app, make the <strong>launch films</strong> and social content, and set up the <strong>social media, automation and AI agents</strong> that keep it posting, replying and reporting every day.</p>
       <div class="cta">
         <a class="btn main" href="mailto:tobioluwadare@gmail.com">Email me</a>
         <a class="btn" href="https://github.com/Skait0">GitHub</a>
       </div>
+      <p class="avail"><b>Open to work:</b> remote full-time and freelance · Nigeria, WAT (UTC+1)</p>
     </div>
-  </header>
-
-  <section class="stats" aria-label="Soccerwizard in numbers">
-    <div><b>1,169</b><span>users since launch</span></div>
-    <div><b>440</b><span>paid passes</span></div>
-    <div><b>14,693</b><span>slips built and graded</span></div>
-    <div><b>2 months</b><span>from launch (30 Sep 2026)</span></div>
   </section>
 
-  <h2>Selected work</h2>
-  <ol class="work">
-    <li>
-      <span class="n">01</span>
+  <section class="sec" id="work">
+    <header><h2>Work</h2><p>Real products with real users. Every number below comes from the live systems.</p></header>
+
+    <article class="entry">
       <div>
         <h3>Soccerwizard: a football data and predictions product</h3>
         <p>I designed, built and run it alone. A statistical model reads results and odds for thousands of games, builds match picks, grades every one after full time, and shows live scores and standings.</p>
-        <div class="tags">JavaScript · Node · Vercel · Supabase (Postgres) · Railway · Telegram bot</div>
-        <div class="links"><a class="more" href="https://www.soccerwizard.live">soccerwizard.live</a></div>
+        <p class="proof"><b>1,169 users</b>, <b>440 paid passes</b> and <b>14,693 slips</b> built and graded in its first two months (launched 30 Sep 2026).</p>
+        <p class="stack-line">JavaScript · Node · Vercel · Supabase (Postgres) · Railway · Telegram bot</p>
+        <div class="links"><a href="https://www.soccerwizard.live">soccerwizard.live</a></div>
       </div>
       <ul class="facts">
         <li>Accounts, passes and payments, with an admin console for revenue, users and messages</li>
         <li>Data from several live feeds, matched across different team names</li>
-        <li>Every pick graded automatically; results checked against a second source</li>
-        <li>Tests guard every release; deploys are batched to keep hosting costs low</li>
+        <li>Every pick graded automatically and checked against a second source</li>
+        <li>Tests guard every release; deploys batched to keep hosting costs low</li>
       </ul>
-    </li>
-    <li>
-      <span class="n">02</span>
+    </article>
+
+    <article class="entry">
+      <div>
+        <h3>Web and app development, the deep end</h3>
+        <p>The hard parts behind Soccerwizard: integrations with 11 sportsbook systems mapped from their own traffic, sign-in and payments, an installable app with push notifications, and performance work on real phones.</p>
+        <p class="proof">Found and fixed a freeze in the slip builder: redraws took <b>15 to 19 seconds</b> for heavy users, now <b>0.34 seconds</b>.</p>
+        <p class="stack-line">JavaScript · Node · REST APIs · Postgres · PWA and web push · Android app (TWA) · Vercel · Railway</p>
+      </div>
+      <ul class="facts">
+        <li>11 sportsbook integrations: reading tickets, matching games and booking codes</li>
+        <li>Accounts with Google sign-in, passes, and online and manual payments with alerts</li>
+        <li>Installable app with "your turn" and "your slip landed" push notifications</li>
+        <li>Nightly backups, failure alerts, and a test suite of over 4,000 checks</li>
+      </ul>
+    </article>
+
+    <article class="entry">
       <div>
         <h3>Code Lab: a typed converter in React and TypeScript</h3>
         <p>Moves a ticket between 11 sportsbooks that each name the same match differently. I rewrote the core in strict TypeScript and tested it against the live system. The rewrite found 13 broken team aliases in production.</p>
-        <div class="tags">TypeScript (strict) · React 19 · Vite · node:test · GitHub Actions</div>
-        <div class="links"><a class="more" href="https://skait0.github.io/soccerwizard-code-lab/">Live demo</a><a class="more" href="https://github.com/Skait0/soccerwizard-code-lab">Code and case study</a></div>
+        <p class="stack-line">TypeScript (strict) · React 19 · Vite · node:test · GitHub Actions</p>
+        <div class="links"><a href="https://skait0.github.io/soccerwizard-code-lab/">Live demo</a><a href="https://github.com/Skait0/soccerwizard-code-lab">Code and case study</a></div>
       </div>
       <ul class="facts">
         <li>Same answers as production on 4,213 team names and over 10,000 name pairs</li>
         <li>Same plan on all 11 sportsbooks; network calls tested with no real bookings</li>
-        <li>Deploys only after type checks and tests pass</li>
+        <li>Publishes only after type checks and tests pass</li>
       </ul>
-    </li>
-    <li>
-      <span class="n">03</span>
-      <div>
-        <h3>Automation that runs the business every day</h3>
-        <p>Scheduled jobs post the day's cards and films, answer the site inbox, watch for big wins, and alert me when a job fails, across X, Telegram and WhatsApp.</p>
-        <div class="tags">JavaScript (Node) · Python · SQL · browser automation · Telegram API · scheduled jobs · MCP server</div>
-      </div>
-      <ul class="facts">
-        <li>Daily posting moved from a paid tool to in-house scripts</li>
-        <li>Each post checked live after it goes out, and logged</li>
-        <li>A guard job warns me when a morning job leaves no trace</li>
-      </ul>
-    </li>
-    <li>
-      <span class="n">04</span>
-      <div>
-        <h3>Motion design for product launches</h3>
-        <p>Short product films from real screen captures: animated in HTML, voiced, with sound effects timed to the frame, then cut for each platform.</p>
-        <div class="tags">HyperFrames · GSAP · Puppeteer capture · ffmpeg · Python (audio timing checks) · voice and sound design</div>
-        <div class="links"><a class="more" href="https://www.youtube.com/@soccerwizardhq">Films on YouTube</a></div>
-      </div>
-      <ul class="facts">
-        <li>Feature launches, how-to guides, match-night films and data charts</li>
-        <li>Sound effects measured to land on the exact frame</li>
-        <li>Covers and safe zones for X, Instagram, TikTok and YouTube Shorts</li>
-      </ul>
-    </li>
-  </ol>
+    </article>
 
-  <h2>What I can do for your brand</h2>
-  <div class="skills">
-    <div><h3>Build the product</h3><p>Web apps, dashboards and tools in React, TypeScript, Node and Postgres. Shipped with tests, built to stay cheap to run.</p></div>
-    <div><h3>Launch it on film</h3><p>Product launch films, feature explainers and social cuts made from your real product, with voice and sound design, sized for every platform.</p></div>
-    <div><h3>Keep it growing</h3><p>Content systems that post, reply and report on their own: social posting, inbox and community bots, alerts and simple dashboards.</p></div>
-  </div>
-  <div class="stack"><b>Languages and tools</b><span>JavaScript · TypeScript · Python · SQL · React · Node · Vite · Postgres (Supabase) · Vercel · Railway · Puppeteer · GSAP · ffmpeg · Git and GitHub Actions</span></div>
-  <p class="one">One person for the whole launch: the product, the film and the posting. Fewer hand-offs, one voice, faster to market.</p>
+    <article class="entry">
+      <div>
+        <h3>Play Penalty: a browser football game</h3>
+        <p>A light penalty shoot-out game for phones, built without a game engine. Players take turns shooting and diving against friends or climb a ranked leaderboard.</p>
+        <p class="stack-line">JavaScript · SVG animation · sound design · Postgres · web push · end-to-end tests</p>
+        <div class="links"><a href="https://www.soccerwizard.live/penalty">Play it</a></div>
+      </div>
+      <ul class="facts">
+        <li>Tap to aim, flick to shoot; the keeper dives and the crowd reacts</li>
+        <li>Turn-by-turn friend duels shared by link, with a "your turn" push to the phone</li>
+        <li>Ranked mode with a leaderboard</li>
+        <li>Tested in two browsers playing each other end to end</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div>
+        <h3>Launch films and motion design</h3>
+        <p>Short product films made from real screen captures, in many styles: Vox-style 2.5D collage explainers, flat graphic motion, cinematic stadium scenes and data stories. Animated in HTML, voiced, with sound effects timed to the exact frame, then cut and covered for each platform.</p>
+        <p class="stack-line">HyperFrames · GSAP · Puppeteer capture · ffmpeg · Python · voice and sound design</p>
+        <div class="links"><a href="https://www.youtube.com/@soccerwizardhq">Watch the films on YouTube</a></div>
+      </div>
+      <ul class="facts">
+        <li>Feature launches, explainers, match-night films and data charts</li>
+        <li>Sound effects measured to land on the frame, checked by script</li>
+        <li>Safe zones and covers for X, Instagram, TikTok and YouTube Shorts</li>
+      </ul>
+      <ul class="stills" aria-label="Film styles">
+        <li><img src="img/booking-code-vox.webp" width="480" height="853" decoding="async" alt="Vox-style collage film: Build yours"><span>Vox-style collage</span></li>
+        <li><img src="img/4-ways-graphic.webp" width="480" height="853" decoding="async" alt="Flat graphic film: Which way is yours?"><span>Flat graphic</span></li>
+        <li><img src="img/spain-v-england.webp" width="480" height="853" decoding="async" alt="Match night film: Spain v England"><span>Stadium match night</span></li>
+        <li><img src="img/studied-8468-slips.webp" width="480" height="853" decoding="async" alt="Data story film: We studied 8,468 slips"><span>Cinematic data story</span></li>
+        <li><img src="img/new-entry-page.webp" width="480" height="853" decoding="async" alt="Launch film: New front page"><span>Product launch</span></li>
+        <li><img src="img/thousand-wizards.webp" width="480" height="853" decoding="async" alt="Milestone film: 1,000 wizards"><span>Milestone</span></li>
+        <li><img src="img/btts-explained.webp" width="480" height="853" decoding="async" alt="Explainer film: What is GG?"><span>Explainer</span></li>
+        <li><img src="img/leagues-are-back.webp" width="480" height="853" decoding="async" alt="Season film: The big leagues are back"><span>Season opener</span></li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div>
+        <h3>Social media management</h3>
+        <p>I run the brand's accounts on X, Instagram, Facebook, TikTok, YouTube Shorts, Telegram and a WhatsApp channel: a daily content plan, posting at the hours the audience is online, replies to comments and mentions, and weekly reviews of what got the most views.</p>
+        <p class="stack-line">Content calendar · copywriting · hashtags · community replies · analytics · Buffer and in-house posting scripts</p>
+      </div>
+      <ul class="facts">
+        <li>A fixed set of formats chosen from 30 days of view data</li>
+        <li>Each platform gets its own cut, caption, hashtags and safe zones</li>
+        <li>Rules per platform for what can and cannot be posted there</li>
+        <li>Posts checked live after they go out, and logged</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div>
+        <h3>AI agents and automation that run the business</h3>
+        <p>AI agents and scheduled jobs post the day's cards and films, answer the site inbox in the brand's voice, watch for big wins and alert me when a job fails, across X, Telegram and WhatsApp. Anything that publishes or spends money waits for a human yes.</p>
+        <p class="stack-line">Claude agents and skills · prompt and instruction writing · MCP server · JavaScript (Node) · Python · SQL · browser automation · Telegram API</p>
+      </div>
+      <ul class="facts">
+        <li>A custom MCP server gives agents 7 tools over the business's own data</li>
+        <li>Training agents with written skills: rules, worked examples and checks for each job, refined from their mistakes</li>
+        <li>Every agent result reviewed against the rules before it counts</li>
+        <li>AI voice clone for film voiceovers, with pronunciation checked by a speech model</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div>
+        <h3>Data analysis and modelling</h3>
+        <p>The statistical model behind the picks, and the habit of testing every idea on data before it ships. The pass mark is set first, and the test runs on games the model has not seen.</p>
+        <p class="stack-line">Statistics · back-testing · SQL · JavaScript and Python data scripts</p>
+      </div>
+      <ul class="facts">
+        <li>Model graded every week against bookmaker prices; changes only ship when they win</li>
+        <li>Back-tested whether injury news improves picks: across 3,284 games it did not, so no rule was added</li>
+        <li>Cup and end-of-season rules built and checked on held-out games before going live</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div>
+        <h3>Data research and entry</h3>
+        <p>For an Upwork client, I verified who filmed each video in a 505-video hip-hop catalogue (1,369 clips) and linked the right Instagram account, following the client's credit rules exactly.</p>
+        <p class="stack-line">Web research · source checking · spreadsheets and CSV · written evidence notes</p>
+      </div>
+      <ul class="facts">
+        <li>Credits traced through video descriptions, channel pages and web search</li>
+        <li>A short evidence note for every record: source, role, link and reason</li>
+        <li>Batch audits after each session so no record is saved wrong</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="sec" id="services">
+    <header><h2>What I can do for your brand</h2></header>
+    <div class="offer">
+      <div><h3>Build web apps and games</h3><p>Web apps, installable phone apps, dashboards and browser games in React, TypeScript, Node and Postgres. Tested, and cheap to run.</p></div>
+      <div><h3>Launch it on film</h3><p>Launch films, explainers and social cuts from your real product, with voice and sound design.</p></div>
+      <div><h3>Run your social media</h3><p>A content plan, daily posts, replies and reports across X, Instagram, TikTok, YouTube and Telegram.</p></div>
+      <div><h3>Automate it with AI</h3><p>Agents and bots that post, reply and report on their own, with clear rules and human approval.</p></div>
+      <div><h3>Train and check AI</h3><p>Write the instructions, examples and checks that teach AI your rules, then review what it produces.</p></div>
+      <div><h3>Data, research and entry</h3><p>Analysis and back-tests, plus accurate data entry, list building and source checking with notes you can audit.</p></div>
+    </div>
+    <div class="tools"><b>Languages and tools</b><span>JavaScript · TypeScript · Python · SQL · HTML and CSS · React · Node · Vite · PWA · Postgres (Supabase) · Claude agents · MCP · prompt writing · Vercel · Railway · Puppeteer · GSAP · ffmpeg · Git and GitHub Actions</span></div>
+    <p class="pitch">One person for the whole launch. <span>The product, the film and the posting, with fewer hand-offs.</span></p>
+  </section>
 
   <footer>
     <div>
-      <h2>Contact</h2>
-      <a class="big" href="mailto:tobioluwadare@gmail.com">tobioluwadare@gmail.com</a>
+      <p>Tell me what you are building.</p>
+      <a class="mail" href="mailto:tobioluwadare@gmail.com">tobioluwadare@gmail.com</a>
     </div>
-    <small>Full-time remote or freelance · Nigeria (WAT, UTC+1)</small>
+    <small>Remote full-time or freelance · Nigeria, WAT (UTC+1)</small>
   </footer>
-</div>
+</main>
 </body>
 </html>
