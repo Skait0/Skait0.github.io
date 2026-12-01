@@ -47,6 +47,7 @@ h2 { margin: 0; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.05; letter-s
 
 /* Work entries */
 .entry { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 48px; padding: 44px 0; border-top: 1px solid var(--line); }
+.entry h3 .ds { color: var(--soft); font-weight: 500; }
 .entry h3 { margin: 0 0 12px; font-size: clamp(22px, 2.3vw, 28px); line-height: 1.15; letter-spacing: -.02em; font-weight: 600; text-wrap: balance; }
 .entry p { margin: 0; color: var(--soft); max-width: 60ch; }
 .proof { margin-top: 18px !important; color: var(--text) !important; font-size: 17px; }
@@ -134,7 +135,7 @@ footer small { color: var(--faint); font-size: 14px; }
 
     <article class="entry">
       <div>
-        <h3>Soccerwizard: a football data and predictions product</h3>
+        <h3><span class="nm">Soccerwizard</span><span class="ds">: a football data and predictions product</span></h3>
         <p>I designed, built and run it alone. A statistical model reads results and odds for thousands of games, builds match picks, grades every one after full time, and shows live scores and standings.</p>
         <p class="proof"><b>1,169 users</b>, <b>440 paid passes</b> and <b>14,693 slips</b> built and graded between launch on 30 Sep 2026 and 1 Dec 2026.</p>
         <p class="stack-line">JavaScript · Node · Vercel · Supabase (Postgres) · Railway · Telegram bot</p>
@@ -166,7 +167,7 @@ footer small { color: var(--faint); font-size: 14px; }
 
     <article class="entry">
       <div>
-        <h3>Code Lab: a typed converter in React and TypeScript</h3>
+        <h3><span class="nm">Code Lab</span><span class="ds">: a typed converter in React and TypeScript</span></h3>
         <p>Moves a ticket between 11 sportsbooks that each name the same match differently. I rewrote the core in strict TypeScript and tested it against the live system. The rewrite found 13 broken team aliases in production.</p>
         <p class="stack-line">TypeScript (strict) · React 19 · Vite · node:test · GitHub Actions</p>
         <div class="links"><a href="https://skait0.github.io/soccerwizard-code-lab/">Live demo</a><a href="https://github.com/Skait0/soccerwizard-code-lab">Code and case study</a></div>
@@ -180,7 +181,7 @@ footer small { color: var(--faint); font-size: 14px; }
 
     <article class="entry">
       <div>
-        <h3>Play Penalty: a browser football game</h3>
+        <h3><span class="nm">Play Penalty</span><span class="ds">: a browser football game</span></h3>
         <p>A light penalty shoot-out game for phones, built without a game engine. Players take turns shooting and diving against friends or climb a ranked leaderboard.</p>
         <p class="stack-line">JavaScript · SVG animation · sound design · Postgres · web push · end-to-end tests</p>
         <div class="links"><a href="https://www.soccerwizard.live/penalty">Play it</a></div>
