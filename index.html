@@ -91,6 +91,14 @@ footer small { color: var(--faint); font-size: 14px; }
   .links a:hover, footer .mail:hover { color: var(--accent); }
   .stills img:hover { transform: translateY(-4px); }
 }
+.emotes { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.emotes img { width: 56px; height: 56px; display: block; }
+@media (prefers-reduced-motion: no-preference) {
+  .emotes li { animation: bob 1.6s ease-in-out infinite; }
+  .emotes li:nth-child(3n+2) { animation-delay: -.5s; }
+  .emotes li:nth-child(3n) { animation-delay: -1s; }
+}
+@keyframes bob { 50% { transform: translateY(-4px) rotate(-3deg); } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
 @media (max-width: 860px) {
@@ -337,6 +345,27 @@ footer small { color: var(--faint); font-size: 14px; }
         <li>AI character swap: a new character on a real dance video, keeping the moves and the sound</li>
         <li>Costed production plans for AI-made series: tools, stages and budget per episode</li>
         <li>AI-made art labelled as AI where the platform asks for it</li>
+      </ul>
+    </article>
+    <article class="entry mini">
+      <div>
+        <h3>Animated chat emotes</h3>
+        <p>54 Twitch-style emotes of the wizard for the site's chat: hype, glow sticks, banker stamp, crystal ball, keepy-ups. Drawn with AI from the logo so he stays the same character, keyed off their background, shrunk to chat size and animated, with their own tab in the emoji picker.</p>
+        <p class="stack-line">AI image generation · prompt writing · background keying · Python · WebP animation · CSS motion</p>
+      </div>
+      <ul class="emotes" aria-label="Wizard emotes">
+        <li><img src="img/emo/wiz-rave.webp" width="56" height="56" alt="Glow sticks"></li>
+        <li><img src="img/emo/wiz-hype.webp" width="56" height="56" alt="Hype"></li>
+        <li><img src="img/emo/wiz-dance.webp" width="56" height="56" alt="Dance"></li>
+        <li><img src="img/emo/wiz-clap.webp" width="56" height="56" alt="Clap"></li>
+        <li><img src="img/emo/wiz-lol.webp" width="56" height="56" alt="LOL"></li>
+        <li><img src="img/emo/wiz-keepy.webp" width="56" height="56" alt="Keepy-ups"></li>
+        <li><img src="img/emo/wiz-banker.webp" width="56" height="56" alt="Banker stamp"></li>
+        <li><img src="img/emo/wiz-x10.webp" width="56" height="56" alt="x10"></li>
+        <li><img src="img/emo/wiz-crystal.webp" width="56" height="56" alt="Crystal ball"></li>
+        <li><img src="img/emo/wiz-champagne.webp" width="56" height="56" alt="Champagne"></li>
+        <li><img src="img/emo/wiz-goal.webp" width="56" height="56" alt="Goal"></li>
+        <li><img src="img/emo/wiz-trophy.webp" width="56" height="56" alt="Trophy"></li>
       </ul>
     </article>
     </div>
