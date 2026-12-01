@@ -58,6 +58,9 @@ h2 { font: 500 13px/1 var(--mono); letter-spacing: .04em; color: var(--faint); m
 .skills div + div { padding-left: 24px; border-left: 1px solid var(--line); }
 .skills h3 { margin: 0 0 8px; font-size: 17px; font-weight: 600; }
 .skills p { margin: 0; color: var(--soft); font-size: 15px; }
+.stack { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 16px; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 15px; }
+.stack b { font-weight: 600; } .stack span { color: var(--soft); font-family: var(--mono); font-size: 14px; line-height: 1.8; }
+@media (max-width: 760px) { .stack { grid-template-columns: 1fr; gap: 6px; } }
 .one { margin: 28px 0 0; font-size: clamp(19px, 2.4vw, 24px); line-height: 1.35; letter-spacing: -.015em; font-weight: 500; max-width: 34ch; }
 
 footer { margin-top: 96px; padding: 48px 0 64px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: end; }
@@ -139,7 +142,7 @@ footer small { color: var(--faint); font-size: 13px; }
       <div>
         <h3>Automation that runs the business every day</h3>
         <p>Scheduled jobs post the day's cards and films, answer the site inbox, watch for big wins, and alert me when a job fails, across X, Telegram and WhatsApp.</p>
-        <div class="tags">Node scripts · browser automation · Telegram API · SQL · scheduled jobs · MCP server</div>
+        <div class="tags">JavaScript (Node) · Python · SQL · browser automation · Telegram API · scheduled jobs · MCP server</div>
       </div>
       <ul class="facts">
         <li>Daily posting moved from a paid tool to in-house scripts</li>
@@ -152,7 +155,7 @@ footer small { color: var(--faint); font-size: 13px; }
       <div>
         <h3>Motion design for product launches</h3>
         <p>Short product films from real screen captures: animated in HTML, voiced, with sound effects timed to the frame, then cut for each platform.</p>
-        <div class="tags">HyperFrames · GSAP · Puppeteer capture · ffmpeg · voice and sound design</div>
+        <div class="tags">HyperFrames · GSAP · Puppeteer capture · ffmpeg · Python (audio timing checks) · voice and sound design</div>
         <div class="links"><a class="more" href="https://www.youtube.com/@soccerwizardhq">Films on YouTube</a></div>
       </div>
       <ul class="facts">
@@ -169,6 +172,7 @@ footer small { color: var(--faint); font-size: 13px; }
     <div><h3>Launch it on film</h3><p>Product launch films, feature explainers and social cuts made from your real product, with voice and sound design, sized for every platform.</p></div>
     <div><h3>Keep it growing</h3><p>Content systems that post, reply and report on their own: social posting, inbox and community bots, alerts and simple dashboards.</p></div>
   </div>
+  <div class="stack"><b>Languages and tools</b><span>JavaScript · TypeScript · Python · SQL · React · Node · Vite · Postgres (Supabase) · Vercel · Railway · Puppeteer · GSAP · ffmpeg · Git and GitHub Actions</span></div>
   <p class="one">One person for the whole launch: the product, the film and the posting. Fewer hand-offs, one voice, faster to market.</p>
 
   <footer>
