@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mayowa Owoeye · Product engineer for brands</title>
+<title>Mayowa Owoeye · Full-stack product engineer</title>
 <meta name="description" content="Mayowa Oluwatobiloba Owoeye builds products, launch films, social media, automation and AI agent workflows for brands. Built and runs Soccerwizard, a football data product with 1,169 users.">
 <meta name="theme-color" content="#0E0F0E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,6 +57,10 @@ h2 { margin: 0; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.05; letter-s
 .facts { margin: 0; padding: 0; list-style: none; align-self: start; }
 .facts li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 15px; }
 .facts li:first-child { border-top: 0; padding-top: 0; }
+.minis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; }
+.entry.mini { grid-template-columns: 1fr; gap: 16px; padding: 36px 0; }
+.entry.mini h3 { font-size: 22px; }
+.entry.mini .facts li { padding: 8px 0; font-size: 14px; }
 .stills span { display: block; margin-top: 8px; font-size: 13px; color: var(--faint); }
 .stills { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 12px; margin: 8px 0 0; padding: 0; list-style: none; }
 .stills img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: var(--raise); transition: transform .25s cubic-bezier(.2,.8,.2,1); }
@@ -96,6 +100,7 @@ footer small { color: var(--faint); font-size: 14px; }
   .sec { padding-top: 72px; }
   .entry { grid-template-columns: 1fr; gap: 24px; padding: 32px 0; }
   .stills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .minis { grid-template-columns: 1fr; }
   .offer { grid-template-columns: 1fr 1fr; }
   .offer div, .offer div:not(:nth-child(3n+1)) { padding: 24px 16px 20px 0; border-left: 0; border-top: 0; }
   .offer div:nth-child(even) { padding-left: 16px; border-left: 1px solid var(--line); }
@@ -113,9 +118,9 @@ footer small { color: var(--faint); font-size: 14px; }
 <main class="wrap">
   <section class="hero">
     <h1>Mayowa Oluwatobiloba Owoeye</h1>
-    <p class="role">Product engineer for brands. Web, apps and games. I build it, <em>film it</em> and keep it running.</p>
+    <p class="role">Full-stack product engineer for brands. Web, apps and games. I build it, <em>film it</em> and keep it running.</p>
     <div class="hero-foot">
-      <p class="intro">I write the <strong>React and TypeScript</strong> app, make the <strong>launch films</strong> and social content, and set up the <strong>social media, automation and AI agents</strong> that keep it posting, replying and reporting every day.</p>
+      <p class="intro">I built and run a football data product that reached <strong>1,169 users in two months</strong>, alone. I write the <strong>full stack</strong>, from React and TypeScript front ends to Node APIs and Postgres, make the <strong>launch films</strong>, run the <strong>social media</strong>, and set up the <strong>automation and AI agents</strong> that keep it posting, replying and reporting every day.</p>
       <div class="cta">
         <a class="btn main" href="mailto:tobioluwadare@gmail.com">Email me</a>
         <a class="btn" href="https://github.com/Skait0">GitHub</a>
@@ -125,7 +130,7 @@ footer small { color: var(--faint); font-size: 14px; }
   </section>
 
   <section class="sec" id="work">
-    <header><h2>Work</h2><p>Real products with real users. Every number below comes from the live systems.</p></header>
+    <header><h2>Case studies</h2><p>Real products with real users. Every number comes from the live systems.</p></header>
 
     <article class="entry">
       <div>
@@ -145,10 +150,10 @@ footer small { color: var(--faint); font-size: 14px; }
 
     <article class="entry">
       <div>
-        <h3>Web and app development, the deep end</h3>
+        <h3>Full-stack engineering, the deep end</h3>
         <p>The hard parts behind Soccerwizard: integrations with 11 sportsbook systems mapped from their own traffic, sign-in and payments, an installable app with push notifications, and performance work on real phones.</p>
         <p class="proof">Found and fixed a freeze in the slip builder: redraws took <b>15 to 19 seconds</b> for heavy users, now <b>0.34 seconds</b>.</p>
-        <p class="stack-line">JavaScript · Node · REST APIs · Postgres · PWA and web push · Android app (TWA) · Vercel · Railway</p>
+        <p class="stack-line">Full stack: JavaScript · Node · REST APIs · Postgres · PWA and web push · Android app (TWA) · Vercel · Railway</p>
       </div>
       <ul class="facts">
         <li>11 sportsbook integrations: reading tickets, matching games and booking codes</li>
@@ -211,7 +216,12 @@ footer small { color: var(--faint); font-size: 14px; }
       </ul>
     </article>
 
-    <article class="entry">
+  </section>
+
+  <section class="sec" id="more">
+    <header><h2>More I do</h2><p>Running the business day to day.</p></header>
+    <div class="minis">
+    <article class="entry mini">
       <div>
         <h3>Social media management</h3>
         <p>I run the brand's accounts on X, Instagram, Facebook, TikTok, YouTube Shorts, Telegram and a WhatsApp channel: a daily content plan, posting at the hours the audience is online, replies to comments and mentions, and weekly reviews of what got the most views.</p>
@@ -225,7 +235,7 @@ footer small { color: var(--faint); font-size: 14px; }
       </ul>
     </article>
 
-    <article class="entry">
+    <article class="entry mini">
       <div>
         <h3>AI agents and automation that run the business</h3>
         <p>AI agents and scheduled jobs post the day's cards and films, answer the site inbox in the brand's voice, watch for big wins and alert me when a job fails, across X, Telegram and WhatsApp. Anything that publishes or spends money waits for a human yes.</p>
@@ -239,7 +249,7 @@ footer small { color: var(--faint); font-size: 14px; }
       </ul>
     </article>
 
-    <article class="entry">
+    <article class="entry mini">
       <div>
         <h3>Data analysis and modelling</h3>
         <p>The statistical model behind the picks, and the habit of testing every idea on data before it ships. The pass mark is set first, and the test runs on games the model has not seen.</p>
@@ -252,7 +262,7 @@ footer small { color: var(--faint); font-size: 14px; }
       </ul>
     </article>
 
-    <article class="entry">
+    <article class="entry mini">
       <div>
         <h3>Data research and entry</h3>
         <p>For an Upwork client, I verified who filmed each video in a 505-video hip-hop catalogue (1,369 clips) and linked the right Instagram account, following the client's credit rules exactly.</p>
@@ -264,6 +274,7 @@ footer small { color: var(--faint); font-size: 14px; }
         <li>Batch audits after each session so no record is saved wrong</li>
       </ul>
     </article>
+    </div>
   </section>
 
   <section class="sec" id="services">
