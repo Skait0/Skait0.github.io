@@ -64,6 +64,8 @@ h2 { margin: 0; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.05; letter-s
 .entry.mini .facts li { padding: 8px 0; font-size: 14px; }
 .stills span { display: block; margin-top: 8px; font-size: 13px; color: var(--faint); }
 .stills { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 12px; margin: 8px 0 0; padding: 0; list-style: none; }
+.stills.wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.stills.wide img { aspect-ratio: 16 / 9; object-fit: cover; }
 .stills.print img { aspect-ratio: 210 / 297; }
 .stills img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: var(--raise); transition: transform .25s cubic-bezier(.2,.8,.2,1); }
 
@@ -200,6 +202,20 @@ footer small { color: var(--faint); font-size: 14px; }
         <li>Turn-by-turn friend duels shared by link, with a "your turn" push to the phone</li>
         <li>Ranked mode with a leaderboard</li>
         <li>Tested in two browsers playing each other end to end</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div>
+        <h3>3D interiors</h3>
+        <p>A lounge built and lit in Blender, rendered on cloud GPUs.</p>
+        <p class="stack-line">Blender · Python · Cycles</p>
+      </div>
+      <ul class="stills wide" aria-label="Lounge renders">
+        <li><img src="img/lounge-dining.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Dining room render"></li>
+        <li><img src="img/lounge-art-wall.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Art wall render"></li>
+        <li><img src="img/lounge-arena.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Gaming arena render"></li>
+        <li><img src="img/lounge-bar.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Back bar shelves render"></li>
       </ul>
     </article>
 
@@ -376,9 +392,9 @@ footer small { color: var(--faint); font-size: 14px; }
     <div class="offer">
       <div><h3>Build web apps and games</h3><p>Front end and back end: web apps, installable phone apps, dashboards and browser games in React, TypeScript, Node and Postgres. Tested, and cheap to run.</p></div>
       <div><h3>Launch it on film and in print</h3><p>Launch films, explainers, voiceovers and social cuts from your real product, with a brand character, AI visuals, sound design and graphics. Plus brochures and catalogues ready for the printer.</p></div>
+      <div><h3>Show a space before it is built</h3><p>3D venues and interiors from a floor plan: photoreal stills, a walkable 360 tour, a walk-through film and a pitch site for investors or buyers.</p></div>
       <div><h3>Run your social media</h3><p>A content plan, daily posts, replies and reports across X, Instagram, TikTok, YouTube and Telegram.</p></div>
-      <div><h3>Automate it with AI</h3><p>Agents and bots that post, reply and report on their own, with clear rules and human approval.</p></div>
-      <div><h3>Train and check AI</h3><p>Write the instructions, examples and checks that teach AI your rules, then review what it produces.</p></div>
+      <div><h3>Automate it with AI</h3><p>Agents and bots that post, reply and report on their own, with clear rules and human approval. Plus the instructions, examples and checks that teach AI your rules.</p></div>
       <div><h3>Data, research and SEO</h3><p>Analysis and back-tests, search and SEO work, and careful data entry and online research with notes you can audit.</p></div>
     </div>
     <div class="tools"><b>Languages and tools</b><span>JavaScript · TypeScript · Python · SQL · HTML and CSS · React · Node · Vite · PWA · Postgres (Supabase) · Claude agents · MCP · prompt writing · ElevenLabs · AI voice cloning · AI image and video generation · Google Search Console · Microsoft Clarity · Vercel · Railway · Puppeteer · GSAP · ffmpeg · Git and GitHub Actions</span></div>
