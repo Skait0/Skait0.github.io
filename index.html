@@ -91,6 +91,16 @@ h2 { margin: 0; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.05; letter-s
 .stills.print img { aspect-ratio: 210 / 297; }
 .stills.cover img { aspect-ratio: 4 / 5; }
 .stills img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: var(--raise); }
+.outcome { grid-column: 1 / -1; margin: 8px 0 0; }
+.outcome table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.outcome caption { margin-bottom: 12px; text-align: left; font-weight: 600; }
+.outcome th, .outcome td { padding: 12px 16px 12px 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+.outcome th { width: 220px; font-weight: 500; }
+.outcome td { color: var(--soft); }
+.outcome td.n { width: 64px; color: var(--text); font-weight: 600; }
+.shot { grid-column: 1 / -1; margin: 0; }
+.shot img { width: 100%; border: 1px solid var(--line); border-radius: 6px; }
+.shot figcaption { margin-top: 8px; font-size: 13px; color: var(--faint); max-width: 75ch; }
 
 /* Services */
 .offer { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); }
@@ -135,6 +145,8 @@ footer small { color: var(--faint); font-size: 14px; }
   .entry { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 32px 0; }
   .stills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .minis { grid-template-columns: minmax(0, 1fr); }
+  .outcome th { width: 116px; }
+  .outcome td.n { width: 40px; }
   .offer { grid-template-columns: 1fr 1fr; }
   .offer div, .offer div:not(:nth-child(3n+1)) { padding: 24px 16px 20px 0; border-left: 0; border-top: 0; }
   .offer div:nth-child(even) { padding-left: 16px; border-left: 1px solid var(--line); }
@@ -229,6 +241,36 @@ footer small { color: var(--faint); font-size: 14px; }
         <li><img src="img/codelab-pick.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Code Lab demo: pick a ticket and the sportsbook to move it to"><span>Pick a ticket and where it goes</span></li>
         <li><img src="img/codelab-result.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Code Lab result: 39 of 40 games found, with the other sportsbook's team names"><span>39 of 40 games matched</span></li>
       </ul>
+    </article>
+
+    <article class="entry">
+      <div>
+        <h3><span class="nm">Lead system</span><span class="ds">: from a public list to HubSpot</span></h3>
+        <p>Bought contact lists are often full of dead emails and repeats. This one starts from the IRS public list of tax preparers. It opens each firm's website, checks that the email's domain accepts mail, and saves one line from the site as a note, with a link to the page it came from. Then it writes a single file that HubSpot can import.</p>
+        <p class="proof">On the first run it checked <b>40 firms</b> and passed <b>9</b>.</p>
+        <p class="stack-line">Node.js, IRS public data, mail server checks, headless Chrome, HubSpot</p>
+      </div>
+      <ul class="facts">
+        <li>Built for my agency, Powerline Digital. It is new, so there are no outreach results to show yet</li>
+        <li>If a website says nothing useful, the note stays blank</li>
+        <li>Saves a phone and a computer screenshot of each site, so a person can check every website note</li>
+        <li>It never sends anything. A person reads the list and writes to each firm</li>
+      </ul>
+      <div class="outcome">
+        <table>
+          <caption>What it decided about the first 40 firms</caption>
+          <tbody>
+            <tr><td class="n">9</td><th scope="row">Ready to contact</th><td>The email is shown on the firm's own website and the email's domain accepts mail</td></tr>
+            <tr><td class="n">9</td><th scope="row">Check by hand</th><td>Tax did not look like the main work, or the domain had no mail server</td></tr>
+            <tr><td class="n">6</td><th scope="row">No email found</th><td>None shown on the pages it read</td></tr>
+            <tr><td class="n">16</td><th scope="row">Skipped</th><td>The website did not open, was empty, or never mentioned tax work</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure class="shot">
+        <picture><source media="(max-width: 480px)" srcset="img/lead-import-phone.webp" width="752" height="239"><img src="img/lead-import.webp" width="1301" height="239" loading="lazy" decoding="async" alt="HubSpot import history. The first hubspot.csv import added 18 new records. The second import of the same file added none."></picture>
+        <figcaption>HubSpot's import history. The bottom row is the first import: 9 people and 9 firms. The row above is the same file again: it added nothing, and HubSpot lists the 18 refused repeats as errors. The top row is a different list.</figcaption>
+      </figure>
     </article>
 
     <article class="entry">
