@@ -4,194 +4,171 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mayowa Owoeye, full-stack product engineer</title>
-<meta name="description" content="Full-stack web apps, games, 3D venues, launch films and AI automation. Built and runs Soccerwizard, a football data product with 1,169 users.">
+<meta name="description" content="Full-stack web apps, games, 3D venues, launch films and AI automation. Built and runs Soccerwizard, a football data product with 1,433 users.">
 <link rel="canonical" href="https://skait0.github.io/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://skait0.github.io/">
 <meta property="og:title" content="Mayowa Owoeye, full-stack product engineer">
-<meta property="og:description" content="Full-stack web apps, games, 3D venues, launch films and AI automation. Built and runs Soccerwizard, a football data product with 1,169 users.">
+<meta property="og:description" content="Full-stack web apps, games, 3D venues, launch films and AI automation. Built and runs Soccerwizard, a football data product with 1,433 users.">
 <meta property="og:image" content="https://skait0.github.io/img/og-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0E0F0E">
+<meta name="theme-color" content="#d5d9d8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root {
-  --bg: #0E0F0E; --raise: #151715; --line: #272A27; --edge: #666B64; --text: #EDEEE9; --soft: #AEB2A9; --faint: #8A8E85;
-  --accent: #FF6B35; --on-accent: #160A04;
-  color-scheme: dark; accent-color: var(--accent);
-}
-* { box-sizing: border-box; }
-html, body { overflow-x: clip; }
-html { -webkit-text-size-adjust: 100%; scrollbar-color: var(--line) var(--bg); }
-body { margin: 0; background: var(--bg); color: var(--text); font: 400 16px/1.6 'Geist', system-ui, sans-serif; font-variant-numeric: tabular-nums; }
-::selection { background: var(--accent); color: var(--on-accent); }
-a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
-a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-img { display: block; max-width: 100%; height: auto; }
-.wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
-
-/* Top links */
-.skip { position: absolute; left: -9999px; }
-.skip:focus { left: 16px; top: 16px; z-index: 2; padding: 12px 16px; border-radius: 8px; background: var(--accent); color: var(--on-accent); font-weight: 600; }
-.top { display: flex; justify-content: flex-end; gap: 24px; padding-top: 16px; }
-.top a { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; color: var(--soft); text-decoration: none; }
-
-/* Hero */
-.hero { padding: 64px 0 80px; border-bottom: 1px solid var(--line); }
-h1 { margin: 0; font-size: clamp(40px, 6vw, 76px); line-height: .98; letter-spacing: -.04em; font-weight: 700; text-wrap: balance; max-width: 20ch; }
-.role { margin: 18px 0 0; font-size: clamp(22px, 2.8vw, 34px); line-height: 1.3; letter-spacing: -.025em; font-weight: 500; color: var(--soft); }
-.role em { font-style: normal; color: var(--accent); }
-.hero-foot { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 48px; margin-top: 56px; align-items: end; }
-.intro { margin: 0; color: var(--soft); font-size: 18px; max-width: 52ch; }
-.reel { margin: 56px 0 0; }
-.reel-frame { aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--raise); }
-.reel-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
-.reel figcaption { margin-top: 12px; color: var(--faint); font-size: 14px; }
-.intro strong { color: var(--text); font-weight: 600; }
-.cta { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
-.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 8px; border: 1px solid var(--edge); text-decoration: none; font-weight: 600; font-size: 15px; white-space: nowrap; transition: border-color .15s, filter .15s; }
-.btn.main { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
-.btn:active { transform: translateY(1px); }
-.avail { grid-column: 1 / -1; margin: 0; font-size: 14px; color: var(--faint); }
-.avail b { color: var(--text); font-weight: 500; }
-
-/* Sections */
-h2 { margin: 0; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.05; letter-spacing: -.03em; font-weight: 600; }
-.sec { padding: 96px 0 0; }
-.sec > header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px 32px; margin-bottom: 16px; }
-.sec > header p { margin: 0; color: var(--faint); max-width: 44ch; }
-
-/* Work entries */
-.entry { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 48px; padding: 44px 0; border-top: 1px solid var(--line); }
-.entry h3 .ds { color: var(--soft); font-weight: 500; }
-.entry h3 { margin: 0 0 12px; font-size: clamp(22px, 2.3vw, 28px); line-height: 1.15; letter-spacing: -.02em; font-weight: 600; text-wrap: balance; }
-.entry p { margin: 0; color: var(--soft); max-width: 60ch; }
-.proof { margin-top: 18px !important; color: var(--text) !important; font-size: 17px; }
-.proof b { font-weight: 600; color: var(--accent); }
-.entry .stack-line { margin-top: 16px; font-size: 14px; color: var(--faint); }
-.links { display: flex; flex-wrap: wrap; gap: 0 24px; margin-top: 8px; }
-.links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; font-size: 15px; text-decoration: underline; text-decoration-color: var(--faint); }
-.facts { margin: 0; padding: 0; list-style: none; align-self: start; }
-.facts li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 15px; }
-.facts li:first-child { border-top: 0; padding-top: 0; }
-.minis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; }
-.entry.mini { grid-template-columns: minmax(0, 1fr); align-content: start; gap: 16px; padding: 36px 0; }
-.entry.mini h3 { font-size: 22px; }
-.entry.mini .proof { font-size: 15px; }
-.entry.mini .facts li { padding: 8px 0; font-size: 14px; }
-.stills span { display: block; margin-top: 8px; font-size: 13px; color: var(--faint); }
-.stills { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 12px; margin: 8px 0 0; padding: 0; list-style: none; }
-.stills.wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.stills.wide img { aspect-ratio: 16 / 9; object-fit: cover; }
-.stills.print img { aspect-ratio: 210 / 297; }
-.stills.cover img { aspect-ratio: 4 / 5; }
-.stills img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: var(--raise); }
-.outcome { grid-column: 1 / -1; margin: 8px 0 0; }
-.outcome table { width: 100%; border-collapse: collapse; font-size: 15px; }
-.outcome caption { margin-bottom: 12px; text-align: left; font-weight: 600; }
-.outcome th, .outcome td { padding: 12px 16px 12px 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
-.outcome th { width: 220px; font-weight: 500; }
-.outcome td { color: var(--soft); }
-.outcome td.n { width: 64px; color: var(--text); font-weight: 600; }
-.shot { grid-column: 1 / -1; margin: 0; }
-.shot img { width: 100%; border: 1px solid var(--line); border-radius: 6px; }
-.shot figcaption { margin-top: 8px; font-size: 13px; color: var(--faint); max-width: 75ch; }
-
-/* Services */
-.offer { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); }
-.offer div { padding: 28px 24px 28px 0; }
-.offer div:not(:nth-child(3n+1)) { padding-left: 24px; border-left: 1px solid var(--line); }
-.offer div:nth-child(n+4) { border-top: 1px solid var(--line); }
-.offer h3 { margin: 0 0 8px; font-size: 18px; font-weight: 600; letter-spacing: -.01em; }
-.offer p { margin: 0; color: var(--soft); font-size: 15px; }
-.tools { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 16px; margin-top: 48px; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 15px; }
-.tools b { font-weight: 600; }
-.tools span { color: var(--soft); font-size: 15px; line-height: 1.8; }
-.pitch { margin: 64px 0 0; font-size: clamp(24px, 3vw, 36px); line-height: 1.3; letter-spacing: -.025em; font-weight: 500; max-width: 26ch; text-wrap: balance; }
-.pitch span { color: var(--soft); }
-
-footer { margin-top: 112px; padding: 56px 0 72px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: end; }
-footer p { margin: 0 0 10px; color: var(--faint); font-size: 15px; }
-footer .mail { font-size: clamp(24px, 3.4vw, 40px); font-weight: 600; letter-spacing: -.025em; text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 8px; overflow-wrap: anywhere; }
-footer small { color: var(--faint); font-size: 14px; }
-
-@media (hover: hover) {
-  .btn:hover { border-color: var(--soft); }
-  .btn.main:hover { filter: brightness(1.08); }
-  .links a:hover, .top a:hover, footer .mail:hover { color: var(--accent); }
-}
-.emotes { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
-.emotes img { width: 56px; height: 56px; display: block; }
-@media (prefers-reduced-motion: no-preference) {
-  .emotes li { animation: bob 1.6s ease-in-out infinite; }
-  .emotes li:nth-child(3n+2) { animation-delay: -.5s; }
-  .emotes li:nth-child(3n) { animation-delay: -1s; }
-}
-@keyframes bob { 50% { transform: translateY(-4px) rotate(-3deg); } }
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
-
-@media (max-width: 860px) {
-  .wrap { padding: 0 16px; }
-  .hero { padding: 56px 0 48px; }
-  .hero-foot { grid-template-columns: 1fr; gap: 24px; margin-top: 32px; }
-  .cta { justify-content: flex-start; }
-  .intro { font-size: 17px; }
-  .sec { padding-top: 72px; }
-  .entry { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 32px 0; }
-  .stills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .minis { grid-template-columns: minmax(0, 1fr); }
-  .outcome th { width: 116px; }
-  .outcome td.n { width: 40px; }
-  .offer { grid-template-columns: 1fr 1fr; }
-  .offer div, .offer div:not(:nth-child(3n+1)) { padding: 24px 16px 20px 0; border-left: 0; border-top: 0; }
-  .offer div:nth-child(even) { padding-left: 16px; border-left: 1px solid var(--line); }
-  .offer div:nth-child(n+3) { border-top: 1px solid var(--line); }
-  .tools { grid-template-columns: 1fr; gap: 6px; }
-}
-@media (max-width: 480px) {
-  .stills.wide { grid-template-columns: minmax(0, 1fr); }
-  .offer { grid-template-columns: 1fr; }
-  .offer div:nth-child(even) { padding-left: 0; border-left: 0; }
-  .offer div + div { border-top: 1px solid var(--line); }
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<a class="skip" href="#work">Skip to case studies</a>
-<nav class="wrap top" aria-label="Page"><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
-<main class="wrap">
-  <section class="hero">
-    <h1>Mayowa Oluwatobiloba Owoeye</h1>
-    <p class="role"><em>Full-stack product engineer.</em> Web, apps and games. I build it, film it and keep it running.</p>
-    <div class="hero-foot">
-      <p class="intro">I built and run Soccerwizard, a football data product, alone. It went live on 30 September 2026 and had <strong>1,169 users by 1 December</strong>. I write the <strong>full stack</strong>, from React and TypeScript front ends to Node APIs and Postgres, make the <strong>launch films</strong>, run the <strong>social media</strong>, and set up the <strong>automation and AI agents</strong> that keep it posting, replying and reporting every day.</p>
-      <div class="cta">
-        <a class="btn main" href="mailto:tobioluwadare@gmail.com">Email me</a>
-        <a class="btn" href="https://github.com/Skait0">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/mayowaowoeye/">LinkedIn</a>
-        <a class="btn" href="/Mayowa-Owoeye-CV.pdf">Download CV</a>
-      </div>
-      <p class="avail"><b>Open to work:</b> remote full-time and freelance, from Nigeria (UTC+1, UK and Europe hours)</p>
+<a class="skip" href="#work">Skip to the work</a>
+<header class="nav wrap">
+  <a class="nav__me" href="#top">Mayowa Owoeye</a>
+  <nav aria-label="Page"><a href="#work">Work</a><a href="#services">Services</a><a href="Mayowa-Owoeye-CV.pdf">CV</a></nav>
+  <a class="btn" href="mailto:tobioluwadare@gmail.com">Email me</a>
+</header>
+
+<main>
+  <section class="hero wrap" id="top">
+    <h1>Mayowa Owoeye</h1>
+    <div class="hero__text">
+      <p class="role">Full-stack product engineer. I build it, film it and keep it running.</p>
+      <p class="hero__act"><button class="btn" type="button" data-reel>Watch the showreel</button></p>
     </div>
-    <figure class="reel">
-      <div class="reel-frame"><iframe src="https://www.youtube-nocookie.com/embed/AwFFk61vLZo?rel=0" title="Showreel: products, launch films and automation by Mayowa Owoeye" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-      <figcaption>Showreel, 1 min 19 s: the products, launch films and automation I build.</figcaption>
-    </figure>
+    <ul class="desk" aria-label="Some of the work">
+      <li class="loose loose--wide" style="--x:60;--y:24;--a:5deg"><a href="#ciro" aria-label="Open Ciro" draggable="false"><img src="img/ciro-stage-lounge.webp" width="1600" height="900" alt="" decoding="async"></a></li>
+      <li class="loose loose--page" style="--x:93;--y:30;--a:8deg"><a href="#capstone-bee" aria-label="Open Capstone Bee" draggable="false"><img src="img/wine-cover.webp" width="480" height="680" alt="" decoding="async"></a></li>
+      <li class="loose loose--wide" style="--x:24;--y:76;--a:-6deg"><a href="#quote-calculator" aria-label="Open Quote calculator" draggable="false"><img src="img/quote-calculator.webp" width="1920" height="1290" alt="" decoding="async"></a></li>
+      <li class="loose loose--wide" style="--x:80;--y:76;--a:-4deg"><a href="#fire-island" aria-label="Open Fire Island" draggable="false"><video src="loop/island.mp4" poster="img/fire-island-bridge.webp" width="1280" height="720" muted loop playsinline preload="none" aria-hidden="true"></video></a></li>
+      <li class="loose loose--tall" style="--x:9;--y:36;--a:-9deg"><a href="#soccerwizard" aria-label="Open Soccerwizard" draggable="false"><img src="img/sw-front.webp" width="540" height="960" alt="" decoding="async"></a></li>
+      <li class="loose loose--tall" style="--x:42;--y:64;--a:8deg"><a href="#stubb" aria-label="Open Stubb" draggable="false"><video src="loop/stubb.mp4" poster="img/stubb-run.webp" width="450" height="800" muted loop playsinline preload="none" aria-hidden="true"></video></a></li>
+      <li class="loose loose--tall" style="--x:75;--y:42;--a:-7deg"><a href="#one-drop" aria-label="Open One Drop" draggable="false"><video src="loop/serum.mp4" poster="img/serum-lands.webp" width="450" height="800" muted loop playsinline preload="none" aria-hidden="true"></video></a></li>
+      <li class="loose loose--tall" style="--x:58;--y:62;--a:-3deg"><a href="#ride-with-fiyin" aria-label="Open Ride With Fiyin" draggable="false"><video src="loop/lamp.mp4" poster="img/fiyin-mercedes.webp" width="450" height="800" muted loop playsinline preload="none" aria-hidden="true"></video></a></li>
+      <li class="loose loose--tall" style="--x:27;--y:38;--a:5deg"><a href="#gulps-and-more" aria-label="Open Gulps and More" draggable="false"><video src="loop/gulps.mp4" poster="img/gulps-flight.webp" width="450" height="800" muted loop playsinline preload="none" aria-hidden="true"></video></a></li>
+    </ul>
   </section>
 
-  <section class="sec" id="work">
-    <header><h2>Case studies</h2><p>Products, brands and client work. Every user number comes from the live systems.</p></header>
+  <div id="work">
+    <section class="big big--sw" data-ground="sw" aria-labelledby="b-sw">
+      <div class="wrap big__in">
+        <div class="big__text">
+          <h2 id="b-sw">Soccerwizard</h2>
+          <p>A football data and predictions product. I designed it, built it and run it alone.</p>
+          <p class="nums"><b>1,433</b> users, <b>579</b> paid passes and <b>19,053</b> slips graded between 30 September and 28 December 2026.</p>
+          <p class="go"><a class="btn" href="#soccerwizard">How I built it</a><a class="line" href="https://www.soccerwizard.live">soccerwizard.live</a></p>
+        </div>
+        <div class="fan"><img src="img/sw-board.webp" width="540" height="960" loading="lazy" decoding="async" alt="Today's predictions: a list of games with the model's pick"><img src="img/sw-front.webp" width="540" height="960" loading="lazy" decoding="async" alt="Soccerwizard front page: a hooded wizard holding a glowing gold football"><img src="img/sw-record.webp" width="540" height="960" loading="lazy" decoding="async" alt="Results by market, with counts"></div>
+      </div>
+    </section>
 
-    <article class="entry">
+    <section class="big big--gulps" data-ground="gulps" aria-labelledby="b-gulps">
+      <div class="wrap big__in">
+        <h2 id="b-gulps"><span>Gulps</span> <span>and More</span></h2>
+        <a class="shot" href="#gulps-and-more" aria-label="Open Gulps and More"><video src="loop/gulps.mp4" poster="img/gulps-flight.webp" width="450" height="800" muted loop playsinline preload="none" aria-hidden="true"></video></a>
+        <p class="big__a">A drinks brand in Lagos sent phone photos and a logo. They got three reels.</p>
+        <p class="big__b go"><a class="btn" data-play href="#gulps-and-more">Watch the reels</a></p>
+      </div>
+    </section>
+
+    <section class="big big--fiyin" data-ground="fiyin" aria-labelledby="b-fiyin">
+      <div class="wrap big__in">
+        <a class="shot shot--a" href="#ride-with-fiyin" aria-label="Open Ride With Fiyin"><video src="loop/lamp.mp4" poster="img/fiyin-mercedes.webp" width="450" height="800" muted loop playsinline preload="none" aria-hidden="true"></video></a>
+        <a class="shot shot--b" href="#ride-with-fiyin" tabindex="-1" aria-hidden="true"><video src="loop/time.mp4" poster="img/fiyin-splash.webp" width="450" height="800" muted loop playsinline preload="none" aria-hidden="true"></video></a>
+        <div class="big__text">
+          <h2 id="b-fiyin">Ride With Fiyin</h2>
+          <p>Two reels for a car dealer. The camera flies into one headlamp and bursts out of the next.</p>
+          <p class="go"><a class="btn" data-play href="#ride-with-fiyin">Watch both</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="big big--clinic" data-ground="clinic" aria-labelledby="b-clinic">
+      <div class="wrap big__in">
+        <h2 id="b-clinic">Clinic chat assistant</h2>
+        <div class="big__text">
+          <p>It gives prices and books the visit in a live calendar. The clinic is made up, the chat works.</p>
+          <p class="go"><a class="btn" href="https://powerlinedigital.app/chat-demo">Talk to it</a><a class="line" href="#clinic-chat">How I built it</a></p>
+        </div>
+        <a class="shot" href="#clinic-chat" aria-label="Open the clinic chat assistant"><img src="img/clinic-chat.webp" width="1920" height="1290" loading="lazy" decoding="async" alt="In the chat, a visitor books a facial. In the calendar beside it, the visit fills Thursday at 1:15 pm."></a>
+      </div>
+    </section>
+
+    <section class="big big--island" data-ground="island" aria-labelledby="b-island">
+      <div class="shot"><video src="loop/island.mp4" poster="img/fire-island-bridge.webp" width="1280" height="720" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+      <div class="wrap big__in">
+        <h2 id="b-island">Fire Island</h2>
+        <p>New York once planned a highway down this island. I built the coast in 3D from real aerial photos, so you can fly the road that never came.</p>
+        <p class="go"><a class="btn" data-play href="#fire-island">Watch the clip</a></p>
+      </div>
+    </section>
+  </div>
+
+  <section class="index wrap" id="more" data-ground="desk" aria-labelledby="index-h">
+    <h2 id="index-h">Everything else</h2>
+    <div class="groups">
+      <section class="group">
+        <h3>Engineering</h3>
+        <ul>
+          <li><a href="#full-stack"><b>Full-stack engineering</b><span>the deep end</span><img src="img/sw-easy.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#code-lab"><b>Code Lab</b><span>a typed converter in React and TypeScript</span><img src="img/codelab-result.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#play-penalty"><b>Play Penalty</b><span>a browser football game</span><img src="img/penalty-shot.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#quote-calculator"><b>Quote calculator</b><span>customers price the job themselves</span><img src="img/quote-calculator.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#lead-system"><b>Lead system</b><span>from a public list to HubSpot</span><img src="img/lead-import.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#ai-agents"><b>AI agents</b><span>jobs that post, reply and report</span><img src="img/sw-board.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#data-modelling"><b>Data and modelling</b><span>every idea tested before it ships</span><img src="img/sw-record.webp" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h3>Film and sound</h3>
+        <ul>
+          <li><a href="#one-drop"><b>One Drop</b><span>a skincare ad in one move</span><img src="img/serum-drop.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#stubb"><b>Stubb</b><span>a product ad with characters</span><img src="img/stubb-lands.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#launch-films"><b>Launch films</b><span>80 film projects for Soccerwizard</span><img src="img/booking-code-vox.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#characters"><b>Characters</b><span>images, video and a mascot</span><img src="img/thousand-wizards.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#voice-audio"><b>Voice and audio</b><span>voiceovers, effects and mixing</span><img src="img/btts-explained.webp" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h3>Brands, print and 3D</h3>
+        <ul>
+          <li><a href="#ciro"><b>Ciro</b><span>a 3D venue and investor site</span><img src="img/ciro-vip-deck.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#powerline-digital"><b>Powerline Digital</b><span>my agency, from logo to launch</span><img src="img/powerline-websites.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#capstone-bee"><b>Capstone Bee</b><span>a wine catalogue for print</span><img src="img/wine-dry-red.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#sabi-guides"><b>Sabi Guides</b><span>interactive courses, sold online</span><img src="img/sabi-savings.webp" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h3>Run every day</h3>
+        <ul>
+          <li><a href="#social-media"><b>Social media</b><span>daily plan, posts and replies</span><img src="img/leagues-are-back.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#seo"><b>SEO and outreach</b><span>4,036 pages indexed by Google</span><img src="img/studied-8468-slips.webp" alt="" loading="lazy" decoding="async"></a></li>
+          <li><a href="#emotes"><b>Chat emotes</b><span>54 of them, animated</span><img src="img/emo/wiz-hype.webp" alt="" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </section>
+    </div>
+  </section>
+
+  <section class="services wrap" id="services" data-ground="desk" aria-labelledby="serv-h">
+    <h2 id="serv-h">What I can do for you</h2>
+    <div class="offer">
+      <div><h3>Build web apps and games</h3><p>Front end and back end: web apps, installable phone apps, dashboards and browser games in React, TypeScript, Node and Postgres.</p></div>
+      <div><h3>Launch it on film and in print</h3><p>Launch films, explainers, voiceovers and social cuts from your real product, with a brand character, AI visuals, sound design and graphics.</p></div>
+      <div><h3>Show a space before it is built</h3><p>3D venues and interiors from a floor plan: photoreal stills, a walkable 360 tour, a walk-through film and a pitch site for investors or buyers.</p></div>
+      <div><h3>Run your social media</h3><p>A content plan, daily posts, replies and reports across X, Instagram, TikTok, YouTube and Telegram.</p></div>
+      <div><h3>Automate it with AI</h3><p>Agents and bots that post, reply and report on their own, with clear rules and human approval.</p></div>
+      <div><h3>Data, research and SEO</h3><p>Analysis and back-tests, search and SEO work, and online research with notes you can audit.</p></div>
+    </div>
+    <details class="tools"><summary>Languages and tools</summary><p>JavaScript, TypeScript, Python, SQL, HTML and CSS, React, Node, Vite, PWA, Postgres (Supabase), Claude agents, MCP, prompt writing, ElevenLabs, AI voice cloning, AI image and video generation, Google Search Console, Microsoft Clarity, Vercel, Cloudflare Pages, Railway, Blender, WeasyPrint, HyperFrames, Puppeteer, GSAP, ffmpeg, Git and GitHub Actions</p></details>
+  </section>
+
+  <section class="cases wrap" aria-label="Case studies">
+    <article class="case" id="soccerwizard">
       <div>
         <h3><span class="nm">Soccerwizard</span><span class="ds">: a football data and predictions product</span></h3>
         <p>I designed, built and run it alone. A statistical model reads results and odds for thousands of games, builds match picks, grades every one after full time, and shows live scores and standings.</p>
-        <p class="proof"><b>1,169 users</b>, <b>440 paid passes</b> and <b>14,693 slips</b> built and graded between launch on 30 Sep 2026 and 1 Dec 2026.</p>
+        <p class="proof"><b>1,433 users</b>, <b>579 paid passes</b> and <b>19,053 slips</b> graded between launch on 30 Sep 2026 and 28 Dec 2026.</p>
         <p class="stack-line">JavaScript, Node, Vercel, Supabase (Postgres), Railway, Telegram bot</p>
         <div class="links"><a href="https://www.soccerwizard.live">soccerwizard.live</a></div>
       </div>
@@ -203,13 +180,12 @@ footer small { color: var(--faint); font-size: 14px; }
       </ul>
       <ul class="stills" aria-label="Soccerwizard screens">
         <li><img src="img/sw-front.webp" width="540" height="960" loading="lazy" decoding="async" alt="Soccerwizard front page: a hooded wizard holding a glowing gold football"><span>Front page</span></li>
-        <li><img src="img/sw-board.webp" width="540" height="960" loading="lazy" decoding="async" alt="Today's predictions: a list of games with the model's pick and its percentage"><span>Today's predictions</span></li>
+        <li><img src="img/sw-board.webp" width="540" height="960" loading="lazy" decoding="async" alt="Today's predictions: a list of games with the model's pick and its percentage"><span>Today’s predictions</span></li>
         <li><img src="img/sw-record.webp" width="540" height="960" loading="lazy" decoding="async" alt="Results by market with counts, the pick of the day and yesterday's record"><span>Graded results</span></li>
         <li><img src="img/sw-easy.webp" width="540" height="960" loading="lazy" decoding="async" alt="Easy mode start screen: your code in 4 questions"><span>Easy mode for new users</span></li>
       </ul>
     </article>
-
-    <article class="entry">
+    <article class="case" id="full-stack">
       <div>
         <h3>Full-stack engineering, the deep end</h3>
         <p>The hard parts behind Soccerwizard: integrations with 11 sportsbook systems, sign-in and payments, an installable app with push notifications, and performance work on real phones.</p>
@@ -219,13 +195,12 @@ footer small { color: var(--faint); font-size: 14px; }
       <ul class="facts">
         <li>11 sportsbook integrations: reading tickets, matching games and booking codes</li>
         <li>Accounts with Google sign-in, passes, and online and manual payments with alerts</li>
-        <li>Installable app with "your turn" and "your slip landed" push notifications</li>
-        <li>A Telegram bot that reads a member's ticket, moves it and replies in seconds</li>
+        <li>Installable app with “your turn” and “your slip landed” push notifications</li>
+        <li>A Telegram bot that reads a member’s ticket, moves it and replies in seconds</li>
         <li>Nightly backups, failure alerts, and a test suite of over 4,000 checks</li>
       </ul>
     </article>
-
-    <article class="entry">
+    <article class="case" id="code-lab">
       <div>
         <h3><span class="nm">Code Lab</span><span class="ds">: a typed converter in React and TypeScript</span></h3>
         <p>Moves a ticket between 11 sportsbooks that each name the same match differently. I rewrote the core in strict TypeScript and tested it against the live system. The rewrite found 13 broken team aliases in production.</p>
@@ -242,11 +217,10 @@ footer small { color: var(--faint); font-size: 14px; }
         <li><img src="img/codelab-result.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Code Lab result: 39 of 40 games found, with the other sportsbook's team names"><span>39 of 40 games matched</span></li>
       </ul>
     </article>
-
-    <article class="entry">
+    <article class="case" id="lead-system">
       <div>
         <h3><span class="nm">Lead system</span><span class="ds">: from a public list to HubSpot</span></h3>
-        <p>Bought contact lists are often full of dead emails and repeats. This one starts from the IRS public list of tax preparers. It opens each firm's website, checks that the email's domain accepts mail, and saves one line from the site as a note, with a link to the page it came from. Then it writes a single file that HubSpot can import.</p>
+        <p>Bought contact lists are often full of dead emails and repeats. This one starts from the IRS public list of tax preparers. It opens each firm’s website, checks that the email’s domain accepts mail, and saves one line from the site as a note, with a link to the page it came from. Then it writes a single file that HubSpot can import.</p>
         <p class="proof">On the first run it checked <b>40 firms</b> and passed <b>9</b>.</p>
         <p class="stack-line">Node.js, IRS public data, mail server checks, headless Chrome, HubSpot</p>
       </div>
@@ -260,7 +234,7 @@ footer small { color: var(--faint); font-size: 14px; }
         <table>
           <caption>What it decided about the first 40 firms</caption>
           <tbody>
-            <tr><td class="n">9</td><th scope="row">Ready to contact</th><td>The email is shown on the firm's own website and the email's domain accepts mail</td></tr>
+            <tr><td class="n">9</td><th scope="row">Ready to contact</th><td>The email is shown on the firm’s own website and the email’s domain accepts mail</td></tr>
             <tr><td class="n">9</td><th scope="row">Check by hand</th><td>Tax did not look like the main work, or the domain had no mail server</td></tr>
             <tr><td class="n">6</td><th scope="row">No email found</th><td>None shown on the pages it read</td></tr>
             <tr><td class="n">16</td><th scope="row">Skipped</th><td>The website did not open, was empty, or never mentioned tax work</td></tr>
@@ -269,11 +243,10 @@ footer small { color: var(--faint); font-size: 14px; }
       </div>
       <figure class="shot">
         <picture><source media="(max-width: 480px)" srcset="img/lead-import-phone.webp" width="752" height="239"><img src="img/lead-import.webp" width="1301" height="239" loading="lazy" decoding="async" alt="HubSpot import history. The first hubspot.csv import added 18 new records. The second import of the same file added none."></picture>
-        <figcaption>HubSpot's import history. The bottom row is the first import: 9 people and 9 firms. The row above is the same file again: it added nothing, and HubSpot lists the 18 refused repeats as errors. The top row is a different list.</figcaption>
+        <figcaption>HubSpot’s import history. The bottom row is the first import: 9 people and 9 firms. The row above is the same file again: it added nothing, and HubSpot lists the 18 refused repeats as errors. The top row is a different list.</figcaption>
       </figure>
     </article>
-
-    <article class="entry">
+    <article class="case" id="clinic-chat">
       <div>
         <h3><span class="nm">Clinic chat assistant</span><span class="ds">: a demo that books the visit</span></h3>
         <p>A chat that gives prices and books, moves or cancels a visit in a live calendar. The clinic is made up, the chat works.</p>
@@ -281,7 +254,7 @@ footer small { color: var(--faint); font-size: 14px; }
         <div class="links"><a href="https://powerlinedigital.app/chat-demo">Talk to the chat</a></div>
       </div>
       <ul class="facts">
-        <li>The AI reads the message. The clinic's own price list and calendar give the prices and free times</li>
+        <li>The AI reads the message. The clinic’s own price list and calendar give the prices and free times</li>
         <li>A reply with a price or time that is not in the records is blocked</li>
         <li>Health questions go to a person</li>
         <li>If the AI is off, or reaches its daily limit, fixed rules answer instead</li>
@@ -290,8 +263,7 @@ footer small { color: var(--faint); font-size: 14px; }
         <picture><source media="(max-width: 480px)" srcset="img/clinic-chat-phone.webp" width="780" height="1688"><img src="img/clinic-chat.webp" width="1920" height="1290" loading="lazy" decoding="async" alt="The demo page. In the chat, a visitor named Ines books a classic facial. In the calendar beside it, the visit fills Thursday at 1:15 pm."></picture>
       </figure>
     </article>
-
-    <article class="entry">
+    <article class="case" id="quote-calculator">
       <div>
         <h3><span class="nm">Quote calculator</span><span class="ds">: a demo where customers price the job themselves</span></h3>
         <p>Tap a sofa and it falls into the van while the price updates. The moving company is made up, the calculator works. The same idea fits cleaners, painters, garages and caterers.</p>
@@ -299,7 +271,7 @@ footer small { color: var(--faint); font-size: 14px; }
         <div class="links"><a href="https://powerlinedigital.app/quote-demo">Load the van</a></div>
       </div>
       <ul class="facts">
-        <li>The price comes from the company's own price list, not from AI</li>
+        <li>The price comes from the company’s own price list, not from AI</li>
         <li>The van gets bigger as the load grows, and a load that needs two vans goes to a person to price</li>
         <li>Weight and stacking are real physics, checked so nothing overlaps or falls through</li>
         <li>Works with a keyboard, and stays still for people who turn motion off</li>
@@ -308,8 +280,7 @@ footer small { color: var(--faint); font-size: 14px; }
         <picture><source media="(max-width: 480px)" srcset="img/quote-calculator-phone.webp" width="780" height="1688"><img src="img/quote-calculator.webp" width="1920" height="1290" loading="lazy" decoding="async" alt="The demo page. Two sofas, a bed, a fridge and other furniture are stacked in a van, and the quote beside it reads $497."></picture>
       </figure>
     </article>
-
-    <article class="entry">
+    <article class="case" id="ciro">
       <div>
         <h3><span class="nm">Ciro</span><span class="ds">: a 3D venue and investor site for a sports and music lounge</span></h3>
         <p>A client in the US is raising money for a sports and live-music lounge that is not built yet. I drew the floor plan, built the whole 5,040 sq ft venue in Blender at real sizes, rendered it on cloud GPUs, and put it on an investor site with a 360° tour, a film and the business plan.</p>
@@ -329,12 +300,11 @@ footer small { color: var(--faint); font-size: 14px; }
         <li><img src="img/ciro-dining.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Ciro dining room with pendant lights and a patterned feature wall"></li>
       </ul>
     </article>
-
-    <article class="entry">
+    <article class="case" id="gulps-and-more">
       <div>
         <h3><span class="nm">Gulps and More</span><span class="ds">: three product reels for a Lagos drinks brand</span></h3>
         <p>The client had phone photos and a logo. I turned them into three Instagram reels: a colour-by-colour flavour reel, a Christmas reel, and one flight that dives into a jar, loops round a pouch and freezes between four bottles without a visible cut.</p>
-        <p class="stack-line">AI images and video from the client's product photos, Python and OpenCV edit, ffmpeg, sound design</p>
+        <p class="stack-line">AI images and video from the client’s product photos, Python and OpenCV edit, ffmpeg, sound design</p>
         <div class="links"><a href="img/gulps-flight.mp4">Watch the flight</a><a href="img/gulps-christmas.mp4">Christmas reel</a><a href="img/gulps-flavours.mp4">Flavour reel</a></div>
       </div>
       <ul class="facts">
@@ -349,11 +319,10 @@ footer small { color: var(--faint); font-size: 14px; }
         <li><img src="img/gulps-sweet.webp" width="540" height="960" loading="lazy" decoding="async" alt="A cocktail pouch with flying limes on a coral background, with the word Sweet"><span>One flavour, one colour</span></li>
       </ul>
     </article>
-
-    <article class="entry">
+    <article class="case" id="ride-with-fiyin">
       <div>
         <h3><span class="nm">Ride With Fiyin</span><span class="ds">: two motion reels for a car dealer</span></h3>
-        <p>Ride With Fiyin sells and swaps cars in Nigeria, and shares car tips. In the first reel the camera flies into one car's headlamp and bursts out of the next. In the second, time stops around each car. Both end on the logo, which I redrew from a small picture.</p>
+        <p>Ride With Fiyin sells and swaps cars in Nigeria, and shares car tips. In the first reel the camera flies into one car’s headlamp and bursts out of the next. In the second, time stops around each car. Both end on the logo, which I redrew from a small picture.</p>
         <p class="stack-line">AI images and video, Python and OpenCV edit, vector logo, ffmpeg, sound design</p>
         <div class="links"><a href="img/fiyin-lamp.mp4">Watch the headlamp reel</a><a href="img/fiyin-time-stops.mp4">Watch the time-stops reel</a></div>
       </div>
@@ -369,8 +338,7 @@ footer small { color: var(--faint); font-size: 14px; }
         <li><img src="img/fiyin-splash.webp" width="540" height="960" loading="lazy" decoding="async" alt="A black Land Cruiser frozen in a wall of water under the words Which one is yours"><span>Time stops</span></li>
       </ul>
     </article>
-
-    <article class="entry">
+    <article class="case" id="one-drop">
       <div>
         <h3><span class="nm">One Drop</span><span class="ds">: a skincare ad in one move</span></h3>
         <p>A 20-second sample ad for a face serum I made up. It plays as one move with no visible cut: the bottle lands in cream, one drop falls from the dropper, and the camera flies into that drop, through a cream swirl and back out to the bottle.</p>
@@ -389,8 +357,7 @@ footer small { color: var(--faint); font-size: 14px; }
         <li><img src="img/serum-end.webp" width="540" height="960" loading="lazy" decoding="async" alt="The bottle stands in a calm golden pool under the words Want one for your product"><span>The last shot</span></li>
       </ul>
     </article>
-
-    <article class="entry">
+    <article class="case" id="stubb">
       <div>
         <h3><span class="nm">Stubb</span><span class="ds">: a product ad with characters</span></h3>
         <p>A sample ad for a product I made up: a heavy little block that stops your charger falling behind the desk. The cables are toys that want to escape. Stubb is the grumpy block that will not let them. In the last shot the toys turn into the real product.</p>
@@ -409,17 +376,16 @@ footer small { color: var(--faint); font-size: 14px; }
         <li><img src="img/stubb-end.webp" width="540" height="960" loading="lazy" decoding="async" alt="The real red block holding three cables under the name Stubb"><span>The real product</span></li>
       </ul>
     </article>
-
-    <article class="entry">
+    <article class="case" id="fire-island">
       <div>
         <h3><span class="nm">Fire Island</span><span class="ds">: a 3D map film</span></h3>
-        <p>New York once planned a four-lane highway down a 32-mile island. It was never built. I built the western part of the island in 3D from real aerial photos and road data, so you can fly over the road that exists and watch the one that doesn't.</p>
+        <p>New York once planned a four-lane highway down a 32-mile island. It was never built. I built the western part of the island in 3D from real aerial photos and road data, so you can fly over the road that exists and watch the one that doesn’t.</p>
         <p class="proof">Built from US government aerial photos and Census road lines, so the coast and roads sit where they really are.</p>
         <p class="stack-line">Three.js, WebGL shaders, Python</p>
-        <div class="links"><a href="img/fire-island-clip.mp4">Watch the 26 second clip</a></div>
+        <div class="links"><a href="img/fire-island-clip.mp4">Watch the 26 second clip</a><a href="https://youtu.be/_zs6Q9w9LL0">Full film on YouTube</a></div>
       </div>
       <ul class="facts">
-        <li>Self-initiated project for YouTube, in production</li>
+        <li>Self-initiated project, published on YouTube</li>
         <li>Research, script, 3D scenes, camera moves and sound</li>
         <li>AI voice, timed to the picture line by line</li>
         <li>Aerial photos: USGS / USDA NAIP</li>
@@ -431,8 +397,7 @@ footer small { color: var(--faint); font-size: 14px; }
         <li><img src="img/fire-island-road-ends.webp" width="1200" height="675" loading="lazy" decoding="async" alt="An orange map pin stands where the lit road stops, next to a parking lot on the beach"><span>Where the road ends today</span></li>
       </ul>
     </article>
-
-    <article class="entry">
+    <article class="case" id="play-penalty">
       <div>
         <h3><span class="nm">Play Penalty</span><span class="ds">: a browser football game</span></h3>
         <p>A light penalty shoot-out game for phones, built without a game engine. Players take turns shooting and diving against friends or climb a ranked leaderboard.</p>
@@ -441,7 +406,7 @@ footer small { color: var(--faint); font-size: 14px; }
       </div>
       <ul class="facts">
         <li>Tap to aim, flick to shoot; the keeper dives and the crowd reacts</li>
-        <li>Turn-by-turn friend duels shared by link, with a "your turn" push to the phone</li>
+        <li>Turn-by-turn friend duels shared by link, with a “your turn” push to the phone</li>
         <li>Ranked mode with a leaderboard</li>
         <li>Tested in two browsers playing each other end to end</li>
       </ul>
@@ -450,8 +415,7 @@ footer small { color: var(--faint); font-size: 14px; }
         <li><img src="img/penalty-shot.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Penalty game: a player about to shoot at the keeper"><span>Your shot</span></li>
       </ul>
     </article>
-
-    <article class="entry">
+    <article class="case" id="powerline-digital">
       <div>
         <h3><span class="nm">Powerline Digital</span><span class="ds">: my agency, from logo to launch</span></h3>
         <p>An agency I started for brands, websites, social media, videos, campaigns and automation. I made the name, the logo, the colours, the website and a set of launch reels that all look like one company.</p>
@@ -471,8 +435,7 @@ footer small { color: var(--faint); font-size: 14px; }
         <li><img src="img/powerline-automation.webp" width="540" height="960" loading="lazy" decoding="async" alt="Automation reel: a missed call turned into a booked visit by text"><span>Automation</span></li>
       </ul>
     </article>
-
-    <article class="entry">
+    <article class="case" id="sabi-guides">
       <div>
         <h3><span class="nm">Sabi Guides</span><span class="ds">: short interactive courses, built and sold online</span></h3>
         <p>Fourteen courses on work, money, health and confidence, each written for Nigeria and again for readers anywhere else. Every course opens with a planner: you put in your own numbers and get your own plan. I did the research, the writing, the build, the artwork and the store.</p>
@@ -483,7 +446,7 @@ footer small { color: var(--faint); font-size: 14px; }
       <ul class="facts">
         <li>A page builder turns a course outline into a finished page</li>
         <li>Health and money lessons written from named sources, such as WHO fact sheets and published studies</li>
-        <li>Each buyer's code opens only the course they paid for</li>
+        <li>Each buyer’s code opens only the course they paid for</li>
         <li>New planners are tested with dozens of different answers before release</li>
       </ul>
       <ul class="stills cover" aria-label="Sabi Guides screens and cover">
@@ -493,8 +456,7 @@ footer small { color: var(--faint); font-size: 14px; }
         <li><img src="img/sabi-savings.webp" width="640" height="800" loading="lazy" decoding="async" alt="Course cover: Save money every month, a climber standing on coins inside a glass jar"><span>Cover art</span></li>
       </ul>
     </article>
-
-    <article class="entry">
+    <article class="case" id="launch-films">
       <div>
         <h3>Launch films and motion design</h3>
         <p>Short product films made from real screen captures, in many styles: Vox-style 2.5D collage explainers, stick-figure cartoon explainers, flat graphic motion, cinematic stadium scenes and data stories. Animated in HTML, voiced, with sound effects timed to the exact frame, then cut for each platform with its own cover.</p>
@@ -515,11 +477,10 @@ footer small { color: var(--faint); font-size: 14px; }
         <li><img loading="lazy" decoding="async" src="img/spain-v-england.webp" width="480" height="853" alt="Match night film: Spain v England"><span>Stadium match night</span></li>
       </ul>
     </article>
-
-    <article class="entry">
+    <article class="case" id="capstone-bee">
       <div>
         <h3><span class="nm">Capstone Bee</span><span class="ds">: a wine and spirits catalogue for print</span></h3>
-        <p>A 16-page A4 product portfolio for a Lagos importer of Italian wines, bitters, tequila and olive oil. I pulled the bottles, vineyard details and tasting notes out of the producers' own brochures, found clean product photos on their websites, cut every bottle out, and laid out the catalogue page by page, ready for the printer.</p>
+        <p>A 16-page A4 product portfolio for a Lagos importer of Italian wines, bitters, tequila and olive oil. I pulled the bottles, vineyard details and tasting notes out of the producers’ own brochures, found clean product photos on their websites, cut every bottle out, and laid out the catalogue page by page, ready for the printer.</p>
         <p class="stack-line">Print layout, image cut-outs, product copy, HTML and CSS to PDF (WeasyPrint), Python</p>
       </div>
       <ul class="facts">
@@ -535,16 +496,10 @@ footer small { color: var(--faint); font-size: 14px; }
         <li><img loading="lazy" decoding="async" src="img/wine-wooden-case.webp" width="480" height="680" alt="Catalogue page: Wooden case selection"><span>Wooden case selection</span></li>
       </ul>
     </article>
-
-  </section>
-
-  <section class="sec" id="more">
-    <header><h2>More I do</h2><p>Mostly from running Soccerwizard day to day.</p></header>
-    <div class="minis">
-    <article class="entry mini">
+    <article class="case" id="social-media">
       <div>
         <h3>Social media management</h3>
-        <p>I run Soccerwizard's accounts on X, Instagram, Facebook, YouTube Shorts, Telegram and a WhatsApp channel: a daily content plan, posting at the hours the audience is online, replies to comments and mentions, and weekly reviews of what got the most views.</p>
+        <p>I run Soccerwizard’s accounts on X, Instagram, Facebook, YouTube Shorts, Telegram and a WhatsApp channel: a daily content plan, posting at the hours the audience is online, replies to comments and mentions, and weekly reviews of what got the most views.</p>
         <p class="stack-line">Content calendar, copywriting, hashtags, community replies, analytics, Buffer and in-house posting scripts</p>
       </div>
       <ul class="facts">
@@ -554,24 +509,22 @@ footer small { color: var(--faint); font-size: 14px; }
         <li>Posts checked live after they go out, and logged</li>
       </ul>
     </article>
-
-    <article class="entry mini">
+    <article class="case" id="ai-agents">
       <div>
         <h3>AI agents and automation for Soccerwizard</h3>
-        <p>AI agents and scheduled jobs post the day's cards and films, answer the site inbox, watch for big wins and alert me when a job fails, across X, Telegram and WhatsApp. New kinds of posts, and anything that spends money, wait for a human yes.</p>
+        <p>AI agents and scheduled jobs post the day’s cards and films, answer the site inbox, watch for big wins and alert me when a job fails, across X, Telegram and WhatsApp. New kinds of posts, and anything that spends money, wait for a human yes.</p>
         <p class="stack-line">Claude agents and skills, prompt and instruction writing, MCP server, JavaScript (Node), Python, SQL, browser automation, Telegram API</p>
       </div>
       <ul class="facts">
-        <li>A custom MCP server gives agents 7 tools over Soccerwizard's own data</li>
+        <li>A custom MCP server gives agents 7 tools over Soccerwizard’s own data</li>
         <li>Training agents with written skills: rules, worked examples and checks for each job, refined from their mistakes</li>
         <li>Every agent result reviewed against the rules before it counts</li>
       </ul>
     </article>
-
-    <article class="entry mini">
+    <article class="case" id="data-modelling">
       <div>
         <h3>Data analysis and modelling</h3>
-        <p>The statistical model behind Soccerwizard's picks, and the habit of testing every idea on data before it ships. The pass mark is set first, and the test runs on games the model has not seen.</p>
+        <p>The statistical model behind Soccerwizard’s picks, and the habit of testing every idea on data before it ships. The pass mark is set first, and the test runs on games the model has not seen.</p>
         <p class="stack-line">Statistics, back-testing, SQL, JavaScript and Python data scripts</p>
       </div>
       <ul class="facts">
@@ -580,11 +533,10 @@ footer small { color: var(--faint); font-size: 14px; }
         <li>Cup and end-of-season rules built and checked on held-out games before going live</li>
       </ul>
     </article>
-
-    <article class="entry mini">
+    <article class="case" id="voice-audio">
       <div>
         <h3>Voice and audio production</h3>
-        <p>Voiceovers for every film from an AI clone of one narrator's voice, run on a cloud GPU.</p>
+        <p>Voiceovers for every film from an AI clone of one narrator’s voice, run on a cloud GPU.</p>
         <p class="stack-line">AI voice cloning, ElevenLabs, Python audio scripts, ffmpeg, mixing and loudness</p>
       </div>
       <ul class="facts">
@@ -593,7 +545,7 @@ footer small { color: var(--faint); font-size: 14px; }
         <li>Every mix set to platform loudness standards</li>
       </ul>
     </article>
-    <article class="entry mini">
+    <article class="case" id="seo">
       <div>
         <h3>SEO, outreach and analytics</h3>
         <p>Search work on Soccerwizard: Search Console reviews, page titles rewritten for what people actually search, a sitemap of every match page, and outreach emails to sports news sites asking to be listed.</p>
@@ -607,10 +559,10 @@ footer small { color: var(--faint); font-size: 14px; }
         <li>Plain English copy for readers whose first language is not English</li>
       </ul>
     </article>
-    <article class="entry mini">
+    <article class="case" id="characters">
       <div>
         <h3>AI images, video and character design</h3>
-        <p>Soccerwizard's wizard mascot: designed with AI image tools in seven action poses (including kick, bicycle kick, juggle, celebrate, cast a spell), cut out cleanly with a background-removal model, and brought to life with AI video for films, covers and the game.</p>
+        <p>Soccerwizard’s wizard mascot: designed with AI image tools in seven action poses (including kick, bicycle kick, juggle, celebrate, cast a spell), cut out cleanly with a background-removal model, and brought to life with AI video for films, covers and the game.</p>
         <p class="stack-line">AI image and video generation, background removal (BiRefNet), Python, character design</p>
       </div>
       <ul class="facts">
@@ -620,10 +572,10 @@ footer small { color: var(--faint); font-size: 14px; }
         <li>AI-made art labelled as AI where the platform asks for it</li>
       </ul>
     </article>
-    <article class="entry mini">
+    <article class="case" id="emotes">
       <div>
         <h3>Animated chat emotes</h3>
-        <p>54 Twitch-style emotes of the wizard for Soccerwizard's chat: hype, glow sticks, banker stamp, crystal ball, keepy-ups. Drawn with AI from the logo so he stays the same character, keyed off their background, shrunk to chat size and animated, with their own tab in the emoji picker.</p>
+        <p>54 Twitch-style emotes of the wizard for Soccerwizard’s chat: hype, glow sticks, banker stamp, crystal ball, keepy-ups. Drawn with AI from the logo so he stays the same character, keyed off their background, shrunk to chat size and animated, with their own tab in the emoji picker.</p>
         <p class="stack-line">AI image generation, prompt writing, background keying, Python, WebP animation, CSS motion</p>
       </div>
       <ul class="emotes" aria-label="Wizard emotes">
@@ -641,33 +593,19 @@ footer small { color: var(--faint); font-size: 14px; }
         <li><img loading="lazy" decoding="async" src="img/emo/wiz-trophy.webp" width="56" height="56" alt="Trophy"></li>
       </ul>
     </article>
-    </div>
   </section>
-
-  <section class="sec" id="services">
-    <header><h2>What I can do for your brand</h2></header>
-    <div class="offer">
-      <div><h3>Build web apps and games</h3><p>Front end and back end: web apps, installable phone apps, dashboards and browser games in React, TypeScript, Node and Postgres. Tested, with low hosting costs.</p></div>
-      <div><h3>Launch it on film and in print</h3><p>Launch films, explainers, voiceovers and social cuts from your real product, with a brand character, AI visuals, sound design and graphics. Plus brochures and catalogues ready for the printer.</p></div>
-      <div><h3>Show a space before it is built</h3><p>3D venues and interiors from a floor plan: photoreal stills, a walkable 360 tour, a walk-through film and a pitch site for investors or buyers.</p></div>
-      <div><h3>Run your social media</h3><p>A content plan, daily posts, replies and reports across X, Instagram, TikTok, YouTube and Telegram.</p></div>
-      <div><h3>Automate it with AI</h3><p>Agents and bots that post, reply and report on their own, with clear rules and human approval. Plus the instructions, examples and checks that teach AI your rules.</p></div>
-      <div><h3>Data, research and SEO</h3><p>Analysis and back-tests, search and SEO work, and online research with notes you can audit.</p></div>
-    </div>
-    <div class="tools"><b>Languages and tools</b><span>JavaScript, TypeScript, Python, SQL, HTML and CSS, React, Node, Vite, PWA, Postgres (Supabase), Claude agents, MCP, prompt writing, ElevenLabs, AI voice cloning, AI image and video generation, Google Search Console, Microsoft Clarity, Vercel, Cloudflare Pages, Railway, Blender, WeasyPrint, HyperFrames, Puppeteer, GSAP, ffmpeg, Git and GitHub Actions</span></div>
-    <p class="pitch">One person for the whole launch. <span>The product, the film and the posting, with fewer hand-offs.</span></p>
-  </section>
-
 </main>
 
-<div class="wrap">
-  <footer id="contact">
-    <div>
-      <p>Tell me what you are building.</p>
-      <a class="mail" href="mailto:tobioluwadare@gmail.com">tobioluwadare@gmail.com</a>
-    </div>
-    <small>Remote full-time or freelance, from Nigeria (UTC+1, UK and Europe hours)</small>
-  </footer>
-</div>
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <p class="foot__ask">Tell me what you are building.</p>
+    <a class="foot__mail" href="mailto:tobioluwadare@gmail.com">tobioluwadare<wbr>@gmail.com</a>
+    <div class="foot__row"><p>Open to remote full-time and freelance work, from Nigeria (UTC+1, UK and Europe hours).</p><nav aria-label="Elsewhere"><a href="https://github.com/Skait0">GitHub</a><a href="https://www.linkedin.com/in/mayowaowoeye/">LinkedIn</a><a href="Mayowa-Owoeye-CV.pdf">Download CV</a></nav></div>
+  </div>
+</footer>
+
+<dialog class="sheet" aria-label="Case study"><div class="sheet__bar"><button class="btn" type="button" data-close>Close</button></div><div class="sheet__play"></div><div class="sheet__body wrap"></div></dialog>
+<div class="peek" aria-hidden="true"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""></div>
+<script src="app.js" defer></script>
 </body>
 </html>
